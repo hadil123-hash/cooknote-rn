@@ -1,93 +1,259 @@
-# 🍳 CookNote — recettes, liste de courses et carnet de cuisine
+# CookNote — Application mobile de recettes et carnet de cuisine
 
-Projet **React Native CLI** (module *Cross Platform React Native*) — application mobile **100 % locale** :
-aucun serveur, aucun appel réseau. Le catalogue est un fichier JSON intégré ; comptes, favoris, recettes
-personnelles, liste de courses et carnet sont stockés sur le téléphone avec **MMKV**.
+CookNote est une application mobile de cuisine développée avec **React Native CLI** et **TypeScript**. Elle permet de découvrir des recettes, de gérer ses recettes personnelles, de préparer une liste de courses et de conserver un carnet des plats réalisés.
 
-> **Binôme :** _Prénom NOM_ · _Prénom NOM_  — **Dépôt :** `cooknote-rn`
+> **Réalisation :** projet développé individuellement par **Hadil Abdelkafi**.
 
-## Choix techniques
+---
 
-| Sujet | Choix | Pourquoi |
-|---|---|---|
-| Type de projet | **React Native CLI 0.89** (pas Expo) | Imposé / bonifié au barème ; modules natifs (VisionCamera, MMKV) sans development build |
-| Navigation | **React Navigation 7** (stack + onglets imbriqués + modale) | Paramètres typés via `ParamList`, flux public/privé selon la session |
-| État | **Zustand** (5 stores persistés + `persist` + MMKV) | Sélecteurs fins, `useShallow`, actions async |
-| Langage | **TypeScript strict** + `noUncheckedIndexedAccess`, alias `@/` | Aucun `any` |
-| Natif | VisionCamera v5 (photo + QR), `react-native-image-picker`, `react-native-bootsplash`, `react-native-quick-crypto`, `@dr.pogodin/react-native-fs` | Cours 11 |
+## 1. Présentation du projet
 
-## Installation et lancement (Android)
+CookNote s'adresse notamment aux étudiants qui souhaitent cuisiner avec un budget limité. L'application propose un catalogue de recettes intégré et permet à l'utilisateur de gérer ses propres contenus depuis son téléphone.
 
-Prérequis : Node ≥ 22.11, JDK 17 ou 21, Android Studio (SDK + émulateur) — voir `docs/INSTALLATION.md`.
+L'application est conçue pour fonctionner **localement, sans backend et sans appel à une API distante**. Le catalogue est fourni dans les ressources de l'application. Les comptes, la session et les données personnelles sont conservés sur l'appareil.
+
+### Fonctionnalités
+
+- **Authentification locale** : inscription, connexion, validation des champs et conservation de la session.
+- **Découvrir** : recette du jour, catégories, recherche et filtres.
+- **Détail d'une recette** : photo, ingrédients, étapes et adaptation des quantités selon le nombre de personnes.
+- **Mes recettes** : consultation des favoris et création/gestion de recettes personnelles.
+- **Liste de courses** : ajout d'ingrédients depuis une recette, regroupement par recette et suivi des articles achetés.
+- **Carnet de cuisine** : enregistrement des plats réalisés avec photo, date, note et commentaire.
+- **Fonctions natives** : écrans dédiés à la caméra et au scan QR, sélection d'image, icône personnalisée et écran de démarrage.
+- **Profil** : statistiques, thème clair/sombre, simulation d'erreurs et déconnexion.
+
+Le catalogue local contient **22 recettes réparties dans 6 catégories**.
+
+---
+
+## 2. Technologies et choix techniques
+
+| Élément | Choix |
+|---|---|
+| Type de projet | React Native CLI |
+| Langage | TypeScript avec mode strict |
+| Navigation | React Navigation |
+| Gestion d'état | Zustand |
+| Persistance locale | MMKV avec le middleware `persist` de Zustand |
+| Architecture UI | Atomic Design |
+| Caméra et QR | VisionCamera |
+| Catalogue | JSON intégré à l'application |
+| Tests | Jest et tests de logique métier |
+
+### Choix de React Native CLI
+
+Le projet utilise React Native CLI plutôt qu'Expo. Ce choix correspond à l'option bonifiée du cahier des charges et permet de disposer des projets natifs Android et iOS pour configurer les fonctionnalités natives.
+
+### Choix de React Navigation
+
+React Navigation organise les parcours à l'aide de piles d'écrans imbriquées et d'onglets. Le parcours public (bienvenue, inscription et connexion) est séparé de l'espace privé, accessible après authentification.
+
+---
+
+## 3. Navigation de l'application
+
+L'application comporte un parcours public et un espace privé.
+
+### Parcours public
+
+- Écran de bienvenue.
+- Inscription.
+- Connexion.
+
+### Espace privé — quatre onglets
+
+1. **Découvrir** : recette du jour, catégories, recherche, filtres et détail d'une recette.
+2. **Mes recettes** : favoris et recettes créées par l'utilisateur.
+3. **Courses** : liste des ingrédients à acheter.
+4. **Carnet** : historique des plats réalisés et création d'une entrée.
+
+Le **profil** est accessible depuis l'en-tête et ne constitue pas un cinquième onglet. Le **scan QR** est présenté dans un écran dédié ouvert sous forme de modale.
+
+---
+
+## 4. Architecture du projet
+
+Le code est organisé par responsabilités afin de séparer l'interface, la navigation, l'accès aux données et la gestion de l'état.
+
+```text
+CookNote/
+├── android/                       # Projet natif Android
+├── ios/                           # Projet natif iOS
+├── assets/
+│   ├── brand/                     # Identité visuelle et mascotte
+│   ├── data/recipes.json          # Catalogue local
+│   ├── icons/                     # Icônes de l'application
+│   └── images/                    # Images des recettes et catégories
+├── docs/                          # Documentation du projet
+├── scripts/                       # Scripts utilitaires et de vérification
+└── src/
+    ├── components/
+    │   ├── atoms/                  # Composants élémentaires
+    │   ├── molecules/              # Assemblages de composants
+    │   ├── organisms/              # Sections d'interface
+    │   └── templates/              # Structures de pages, dont AppLayout
+    ├── hooks/                      # Hooks personnalisés
+    ├── navigation/                 # Stacks, onglets et paramètres typés
+    ├── repositories/               # Accès au catalogue local
+    ├── screens/                    # Écrans de l'application
+    ├── services/                   # Services locaux, notamment les photos
+    ├── store/                      # Stores Zustand et persistance MMKV
+    ├── theme/                      # Thème et palette
+    ├── types/                      # Types métier TypeScript
+    └── utils/                      # Validation et fonctions utilitaires
+```
+
+### Gestion des données
+
+Le catalogue est chargé depuis `assets/data/recipes.json`. Le fichier `src/repositories/recipeRepository.ts` centralise l'accès aux recettes et expose les opérations de consultation, de recherche et de filtrage.
+
+Les écrans passent par les stores et les couches prévues à cet effet : ils n'accèdent pas directement au fichier JSON ni à MMKV. Zustand gère l'état de l'application et MMKV assure la persistance locale. Les données personnelles sont séparées par utilisateur.
+
+---
+
+## 5. Prérequis
+
+Pour installer et lancer le projet sur Android, prévoir :
+
+- Node.js (version LTS recommandée) et npm ;
+- JDK compatible avec la configuration Android du projet ;
+- Android Studio avec le SDK Android et les outils de compilation ;
+- un émulateur Android ou un téléphone Android avec le débogage USB activé ;
+- Git.
+
+Sous Windows, vérifier que `ANDROID_HOME` ou `ANDROID_SDK_ROOT` pointe vers le dossier du SDK Android et que `platform-tools` est présent dans le `PATH`.
+
+---
+
+## 6. Installation
+
+### 6.1 Cloner le dépôt
+
+```bash
+git clone --branch develop https://github.com/hadil123-hash/cooknote-rn.git
+cd cooknote-rn
+```
+
+### 6.2 Installer les dépendances
 
 ```bash
 npm install
-npm start                 # terminal 1 : Metro
-npm run android           # terminal 2 : compile et lance sur l'émulateur / le téléphone
 ```
 
-Vérifications : `npm run lint:types` (tsc strict) · `npm test` (Jest) · `npm run test:core` (contrôle du catalogue).
+### 6.3 Préparer Android
 
-**APK de rendu** (release, signé avec la clé debug fournie par le template — suffisant pour la démo) :
+Connecter un appareil Android avec le débogage USB activé ou démarrer un émulateur. Vérifier que l'appareil est détecté :
 
 ```bash
-cd android && ./gradlew assembleRelease     # Windows : gradlew.bat assembleRelease
-# → android/app/build/outputs/apk/release/app-release.apk
+adb devices
 ```
 
-iOS (si macOS) : `cd ios && bundle install && bundle exec pod install && cd .. && npm run ios`.
+Le fichier `android/local.properties` est propre à chaque machine et ne doit pas être versionné.
 
-## Architecture
+---
 
-```
-src/
-├── components/   atoms/ (AppText, AppButton, AppInput, Icon, Pill)
-│                 molecules/ (SearchBar, RecipeCard, RatingStars)
-│                 organisms/ (AppHeader, ScreenHeader, CategoryGrid, CategoryTiles, ProfileButton)
-│                 templates/ (AppLayout, BootstrapGate)
-├── screens/      auth · discover · recipes · shopping · journal · profile · native (caméra, QR)
-├── navigation/   RootNavigator, AuthStack, MainTabs, 3 stacks, types.ts (ParamList)
-├── repositories/ recipeRepository.ts   ← SEUL accès au JSON, Promises + latence 300–800 ms
-├── store/        storage.ts (adaptateur MMKV) · useAuthStore · useRecipesStore · useFavoritesStore
-│                 useShoppingStore · useJournalStore · useMediaStore · accountActions
-├── services/media/ photoStorage.ts (copie des photos dans les documents de l'app)
-├── hooks/        useDebouncedValue · useAppHydrated
-├── theme/        palette.ts · ThemeContext.tsx (Context API + MMKV)
-├── types/        Recipe, Ingredient, Category, Difficulty, User, ShoppingItem, JournalEntry…
-└── utils/        scaleQuantity · validators · guards (isRecipe) · hashPassword · format · images
+## 7. Lancement de l'application
+
+Ouvrir un premier terminal à la racine du projet et démarrer Metro :
+
+```bash
+npm start
 ```
 
-Règle des couches : **écran → store → repository / persist(MMKV)**. Les écrans n'importent jamais le JSON ni MMKV.
+Garder ce terminal ouvert. Dans un deuxième terminal, à la racine du projet, lancer l'application Android :
 
-## Fonctionnalités
+```bash
+npm run android
+```
 
-- **Public** : splash natif pendant la réhydratation · inscription (validation champ par champ, e-mail unique,
-  mot de passe **salé + haché PBKDF2**, case « conditions ») · connexion (message générique, œil afficher/masquer).
-- **Découvrir** : recette du jour + « Autre recette » · tuiles de catégories · écran **Catégories** (grille 2 colonnes)
-  · recherche avec **debounce 400 ms** (titre + ingrédients) · filtres difficulté / durée · états chargement / vide / erreur + **Réessayer**.
-- **Détail** : image, infos, **nombre de personnes 1–8 (quantités recalculées)**, favori, partage, « Ajouter à ma liste ».
-- **Mes recettes** : segments Favoris / Mes créations · formulaire (listes dynamiques, photo caméra ou galerie,
-  validation) · suppression avec confirmation (`Alert`).
-- **Courses** : `SectionList` par recette, cocher, **Tout cocher**, supprimer les cochés, tout vider, compteur dérivé « x / y ».
-- **Carnet** : entrée = recette (liste ou **scan QR** `cooknote://recipe/r-001`) + photo + date + note 1–5 + commentaire ;
-  identifiant inconnu → message clair (`RecipeNotFoundError`) ; refus caméra → message + lien vers les réglages.
-- **Profil** (avatar du header) : stats, thème clair/sombre (Context + MMKV), « Simuler des erreurs »
-  (1 requête sur 3 échoue), déconnexion, **bonus : suppression du compte et de ses données**.
+Pour lancer l'application iOS, utiliser un environnement macOS configuré avec Xcode :
 
-## Données séparées par utilisateur
+```bash
+npm run ios
+```
 
-Chaque store stocke `xxxByUser: Record<userId, …>` : deux comptes sur le même téléphone ne partagent rien.
-Les photos sont **copiées dans le dossier de documents** de l'app ; au rendu, `resolvePhotoUri` reconstruit le
-chemin à partir du nom du fichier (robuste aux changements de chemin iOS).
+> Le lancement iOS nécessite macOS et Xcode. Le lancement Android est possible sous Windows, macOS ou Linux avec l'environnement Android configuré.
 
-## Git (à respecter, noté)
+---
 
-Voir `docs/GIT_WORKFLOW.md` : une branche par fonctionnalité, Conventional Commits, jamais de `push --force` sur `main`.
+## 8. Vérifications et tests
 
-## Répartition des tâches
+Les commandes suivantes permettent de vérifier les types TypeScript et d'exécuter les tests du projet :
 
-Voir `docs/REPARTITION_BINOME.md` — à adapter à votre contribution réelle.
+```bash
+npm run lint:types
+npm test -- --runInBand
+npm run test:core
+```
 
-## Captures d'écran
+- `lint:types` lance la vérification TypeScript sans générer de fichiers de sortie.
+- `test` exécute les tests automatisés avec Jest.
+- `test:core` lance les vérifications de logique métier prévues dans le projet.
 
-_À ajouter avant le rendu (dossier `docs/screenshots/`)_ : Bienvenue · Inscription · Découvrir · Détail · Courses · Mes recettes · Carnet · Profil.
+---
+
+## 9. Captures d'écran
+
+Ajouter dans `docs/screenshots/` des captures prises depuis l'application en fonctionnement. Les captures doivent montrer les écrans réels de l'application et non uniquement la maquette de conception.
+
+| Écran | Fichier à ajouter |
+|---|---|
+| Bienvenue / authentification | `docs/screenshots/auth.png` |
+| Découvrir et catégories | `docs/screenshots/discover.png` |
+| Détail d'une recette | `docs/screenshots/recipe-detail.png` |
+| Mes recettes | `docs/screenshots/my-recipes.png` |
+| Liste de courses | `docs/screenshots/shopping.png` |
+| Carnet de cuisine | `docs/screenshots/journal.png` |
+| Profil | `docs/screenshots/profile.png` |
+
+Après avoir ajouté les images, insérer par exemple les lignes suivantes dans cette section :
+
+```markdown
+![Écran Découvrir](docs/screenshots/discover.png)
+![Détail d'une recette](docs/screenshots/recipe-detail.png)
+![Liste de courses](docs/screenshots/shopping.png)
+```
+
+---
+
+## 10. Réalisation individuelle
+
+**Projet réalisé individuellement par : Hadil Abdelkafi.**
+
+Les activités suivantes ont été prises en charge individuellement :
+
+- conception de l'interface et mise en place de l'identité visuelle ;
+- création de l'architecture React Native et des composants Atomic Design ;
+- développement des écrans et de la navigation ;
+- définition des types TypeScript et de l'accès au catalogue local ;
+- gestion de l'état avec Zustand et persistance avec MMKV ;
+- intégration des fonctionnalités de recettes, de courses et de carnet ;
+- vérification du code, tests et rédaction de la documentation.
+
+> Le cahier des charges initial prévoit un travail en binôme. Cette version du dépôt documente une réalisation individuelle. Les modalités de remise individuelle doivent être confirmées avec l'enseignant.
+
+---
+
+## 11. Fonctionnement local et données
+
+CookNote est conçue pour fonctionner sans serveur. Le catalogue est intégré à l'application et les données de compte et d'utilisation sont conservées localement avec MMKV.
+
+Les mots de passe ne doivent pas être stockés en clair : le projet prévoit leur hachage côté application. Cette authentification locale répond au scénario pédagogique hors ligne, mais ne remplace pas un système d'authentification serveur adapté à une application de production.
+
+Le dépôt ne doit pas contenir de secrets, de clés de signature privées, de fichiers `.env`, du dossier `node_modules` ni de répertoires de compilation.
+
+---
+
+## 12. Dépôt et livrables
+
+- **Dépôt GitHub :** [cooknote-rn — branche develop](https://github.com/hadil123-hash/cooknote-rn/tree/develop)
+- **APK Android :** à ajouter après génération, par exemple dans le dossier `release/`.
+- **Vidéo de démonstration :** à ajouter si elle est utilisée à la place de l'APK.
+
+---
+
+## 13. Auteur
+
+**Hadil Abdelkafi**  
+GitHub : [@hadil123-hash](https://github.com/hadil123-hash)
