@@ -1,0 +1,60 @@
+{
+  "name": "cooknote",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "lint:types": "tsc --noEmit",
+    "test": "jest",
+    "test:core": "node scripts/smoke-core.mjs",
+    "format": "prettier --write \"src/**/*.{ts,tsx}\" App.tsx",
+    "assets:bootsplash": "react-native-bootsplash generate assets/brand/cooknote-mark.png --platforms=android,ios --background=FFF7E6 --logo-width=120 --assets-output=assets/bootsplash"
+  },
+  "dependencies": {
+    "@dr.pogodin/react-native-fs": "^2.41.0",
+    "@react-navigation/bottom-tabs": "^7.22.0",
+    "@react-navigation/native": "^7.1.28",
+    "@react-navigation/native-stack": "^7.21.3",
+    "react": "19.3.0",
+    "react-native": "0.89.1",
+    "react-native-bootsplash": "^7.4.1",
+    "react-native-gesture-handler": "^2.30.0",
+    "react-native-image-picker": "^8.3.0",
+    "react-native-mmkv": "^4.3.2",
+    "react-native-nitro-image": "^0.15.2",
+    "react-native-nitro-modules": "^0.37.2",
+    "react-native-quick-crypto": "^1.1.11",
+    "react-native-safe-area-context": "^5.11.1",
+    "react-native-screens": "^4.19.0",
+    "react-native-vision-camera": "^5.2.5",
+    "react-native-vision-camera-barcode-scanner": "^5.2.5",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "@babel/runtime": "^7.28.0",
+    "@react-native-community/cli": "21.1.2",
+    "@react-native-community/cli-platform-android": "21.1.2",
+    "@react-native-community/cli-platform-ios": "21.1.2",
+    "@react-native/babel-preset": "0.89.1",
+    "@react-native/community-cli-plugin": "0.89.1",
+    "@react-native/jest-preset": "^0.89.1",
+    "@react-native/metro-config": "0.89.1",
+    "@react-native/typescript-config": "0.89.1",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.3.0",
+    "@types/react-test-renderer": "^19.1.0",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "jest": "^29.7.0",
+    "prettier": "^3.5.3",
+    "react-test-renderer": "^19.3.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.11.0"
+  }
+}

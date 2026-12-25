@@ -1,0 +1,926 @@
+[
+  {
+    "id": "r-001",
+    "title": "Pâtes crémeuses au thon",
+    "category": "plat",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "estimatedCost": 7.5,
+    "image": "pasta.jpg",
+    "description": "Un plat réconfortant, rapide et économique, avec une sauce onctueuse au citron.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Pâtes",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Thon naturel",
+        "quantity": 1,
+        "unit": "boîte"
+      },
+      {
+        "id": "i-3",
+        "name": "Crème fraîche",
+        "quantity": 10,
+        "unit": "cl"
+      },
+      {
+        "id": "i-4",
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-5",
+        "name": "Persil",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Faire cuire les pâtes dans une grande casserole d'eau salée.",
+      "Mélanger la crème, le thon égoutté et le jus de citron.",
+      "Ajouter les pâtes, mélanger doucement et parsemer de persil."
+    ]
+  },
+  {
+    "id": "r-002",
+    "title": "Salade quinoa & avocat",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "estimatedCost": 8.2,
+    "image": "quinoa.jpg",
+    "description": "Une salade fraîche et colorée, parfaite pour un déjeuner léger.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Quinoa",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Avocat",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-3",
+        "name": "Tomates cerises",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "i-4",
+        "name": "Concombre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Rincer puis cuire le quinoa, laisser refroidir.",
+      "Couper les légumes et l'avocat en morceaux.",
+      "Mélanger avec le quinoa et assaisonner."
+    ]
+  },
+  {
+    "id": "r-003",
+    "title": "Pancakes moelleux",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 18,
+    "servings": 4,
+    "estimatedCost": 5.4,
+    "image": "pancakes.jpg",
+    "description": "Des pancakes doux et aériens pour un petit-déjeuner gourmand.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Farine",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Lait",
+        "quantity": 20,
+        "unit": "cl"
+      },
+      {
+        "id": "i-3",
+        "name": "Œuf",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-4",
+        "name": "Sucre",
+        "quantity": 30,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Mélanger la farine, le sucre et les œufs.",
+      "Verser le lait progressivement pour obtenir une pâte lisse.",
+      "Cuire de petites louches dans une poêle chaude."
+    ]
+  },
+  {
+    "id": "r-004",
+    "title": "Smoothie fraise-banane",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 5,
+    "servings": 2,
+    "estimatedCost": 4.1,
+    "image": "smoothie.jpg",
+    "description": "Une boisson fruitée et veloutée, sans sucre ajouté.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Fraises",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Banane",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-3",
+        "name": "Yaourt nature",
+        "quantity": 1,
+        "unit": "pot"
+      },
+      {
+        "id": "i-4",
+        "name": "Lait",
+        "quantity": 10,
+        "unit": "cl"
+      }
+    ],
+    "steps": [
+      "Laver et équeuter les fraises.",
+      "Éplucher la banane et la couper en rondelles.",
+      "Mixer tous les ingrédients jusqu'à obtenir une texture lisse."
+    ]
+  },
+  {
+    "id": "r-005",
+    "title": "Riz sauté aux légumes",
+    "category": "petit-budget",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 2,
+    "estimatedCost": 4.8,
+    "image": "salad.jpg",
+    "description": "Une recette anti-gaspillage idéale pour utiliser les légumes du réfrigérateur.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Riz cuit",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Carotte",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-3",
+        "name": "Petits pois",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "id": "i-4",
+        "name": "Sauce soja",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Couper la carotte en petits dés.",
+      "Faire revenir les légumes dans une poêle.",
+      "Ajouter le riz et la sauce soja, puis faire sauter 4 minutes."
+    ]
+  },
+  {
+    "id": "r-006",
+    "title": "Brownies chocolat",
+    "category": "dessert",
+    "difficulty": "moyen",
+    "durationMin": 35,
+    "servings": 6,
+    "estimatedCost": 7.9,
+    "image": "brownies.jpg",
+    "description": "Un brownie fondant au cœur chocolaté et à la croûte délicate.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Chocolat noir",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Beurre",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "i-3",
+        "name": "Sucre",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "i-4",
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-5",
+        "name": "Farine",
+        "quantity": 70,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Faire fondre le chocolat avec le beurre.",
+      "Fouetter les œufs et le sucre, puis incorporer le chocolat.",
+      "Ajouter la farine et cuire 20 à 25 minutes à 180 °C."
+    ]
+  },
+  {
+    "id": "r-007",
+    "title": "Omelette aux herbes",
+    "category": "petit-budget",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 1,
+    "estimatedCost": 2.6,
+    "image": "omelette.jpg",
+    "description": "Un repas express riche en goût, à accompagner d'une salade.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-2",
+        "name": "Persil",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "id": "i-3",
+        "name": "Lait",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Battre les œufs avec le lait et les herbes.",
+      "Verser dans une poêle légèrement huilée.",
+      "Cuire à feu doux et plier l'omelette avant de servir."
+    ]
+  },
+  {
+    "id": "r-008",
+    "title": "Couscous aux légumes",
+    "category": "plat",
+    "difficulty": "moyen",
+    "durationMin": 45,
+    "servings": 4,
+    "estimatedCost": 11.5,
+    "image": "couscous.jpg",
+    "description": "Un couscous parfumé aux légumes de saison, généreux et familial.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Semoule",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Carottes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-3",
+        "name": "Courgette",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-4",
+        "name": "Pois chiches",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "id": "i-5",
+        "name": "Concentré de tomate",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Préparer les légumes et rincer les pois chiches.",
+      "Faire mijoter les légumes avec le concentré et les épices.",
+      "Cuire la semoule et servir avec le bouillon."
+    ]
+  },
+  {
+    "id": "r-009",
+    "title": "Tartines avocat & œuf",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 12,
+    "servings": 2,
+    "estimatedCost": 5.1,
+    "image": "salad.jpg",
+    "description": "Des tartines colorées et nourrissantes pour un brunch rapide.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Pain complet",
+        "quantity": 2,
+        "unit": "tranches"
+      },
+      {
+        "id": "i-2",
+        "name": "Avocat",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-3",
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      }
+    ],
+    "steps": [
+      "Faire cuire les œufs mollets ou au plat.",
+      "Écraser l'avocat avec du citron et du sel.",
+      "Tartiner le pain et déposer les œufs."
+    ]
+  },
+  {
+    "id": "r-010",
+    "title": "Soupe de lentilles corail",
+    "category": "petit-budget",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 3,
+    "estimatedCost": 4.9,
+    "image": "couscous.jpg",
+    "description": "Une soupe douce et réconfortante, très économique.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Lentilles corail",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Carotte",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-3",
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-4",
+        "name": "Bouillon",
+        "quantity": 700,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Faire revenir l'oignon et la carotte.",
+      "Ajouter les lentilles et le bouillon.",
+      "Cuire 20 minutes puis mixer selon la texture souhaitée."
+    ]
+  },
+  {
+    "id": "r-011",
+    "title": "Muffins aux myrtilles",
+    "category": "dessert",
+    "difficulty": "moyen",
+    "durationMin": 30,
+    "servings": 6,
+    "estimatedCost": 7.2,
+    "image": "pancakes.jpg",
+    "description": "De petits muffins moelleux avec des fruits acidulés.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Farine",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Myrtilles",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "i-3",
+        "name": "Yaourt",
+        "quantity": 1,
+        "unit": "pot"
+      },
+      {
+        "id": "i-4",
+        "name": "Sucre",
+        "quantity": 70,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 180 °C.",
+      "Mélanger les ingrédients secs puis ajouter le yaourt.",
+      "Incorporer les myrtilles et cuire 18 à 20 minutes."
+    ]
+  },
+  {
+    "id": "r-012",
+    "title": "Citronnade maison",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 8,
+    "servings": 4,
+    "estimatedCost": 2.8,
+    "image": "smoothie.jpg",
+    "description": "Une citronnade fraîche, légèrement sucrée et très simple.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Citrons",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-2",
+        "name": "Eau",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "id": "i-3",
+        "name": "Miel",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Presser les citrons.",
+      "Mélanger le jus, l'eau et le miel.",
+      "Réserver au frais et servir avec des glaçons."
+    ]
+  },
+  {
+    "id": "r-013",
+    "title": "Gratin de pommes de terre",
+    "category": "plat",
+    "difficulty": "moyen",
+    "durationMin": 50,
+    "servings": 4,
+    "estimatedCost": 8.6,
+    "image": "pasta.jpg",
+    "description": "Un gratin doré et crémeux avec des ingrédients simples.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Pommes de terre",
+        "quantity": 700,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Crème",
+        "quantity": 20,
+        "unit": "cl"
+      },
+      {
+        "id": "i-3",
+        "name": "Fromage râpé",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "i-4",
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      }
+    ],
+    "steps": [
+      "Couper les pommes de terre en fines rondelles.",
+      "Disposer dans un plat frotté à l'ail et ajouter la crème.",
+      "Parsemer de fromage et cuire 40 minutes à 180 °C."
+    ]
+  },
+  {
+    "id": "r-014",
+    "title": "Salade fraîche croquante",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "estimatedCost": 4.3,
+    "image": "salad.jpg",
+    "description": "Une salade très fraîche, relevée d'une vinaigrette citronnée.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Laitue",
+        "quantity": 1,
+        "unit": "petite"
+      },
+      {
+        "id": "i-2",
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-3",
+        "name": "Concombre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-4",
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Laver et essorer les légumes.",
+      "Couper les tomates et le concombre.",
+      "Assaisonner avec le citron et l'huile d'olive."
+    ]
+  },
+  {
+    "id": "r-015",
+    "title": "Cookies aux pépites",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 22,
+    "servings": 8,
+    "estimatedCost": 6.4,
+    "image": "brownies.jpg",
+    "description": "Des cookies maison croustillants à l'extérieur et tendres au centre.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Farine",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Beurre",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "i-3",
+        "name": "Sucre",
+        "quantity": 90,
+        "unit": "g"
+      },
+      {
+        "id": "i-4",
+        "name": "Pépites chocolat",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Mélanger le beurre mou et le sucre.",
+      "Ajouter la farine puis les pépites.",
+      "Former des boules et cuire 10 à 12 minutes à 180 °C."
+    ]
+  },
+  {
+    "id": "r-016",
+    "title": "Thé glacé pêche",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 3,
+    "estimatedCost": 3.5,
+    "image": "smoothie.jpg",
+    "description": "Un thé glacé parfumé à la pêche, idéal pour les journées chaudes.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Thé noir",
+        "quantity": 2,
+        "unit": "sachets"
+      },
+      {
+        "id": "i-2",
+        "name": "Pêche",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-3",
+        "name": "Miel",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Infuser le thé dans 500 ml d'eau chaude puis refroidir.",
+      "Mixer une pêche avec le miel.",
+      "Mélanger au thé et ajouter des glaçons et des tranches de pêche."
+    ]
+  },
+  {
+    "id": "r-017",
+    "title": "Wraps de légumes",
+    "category": "petit-budget",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "estimatedCost": 5.8,
+    "image": "quinoa.jpg",
+    "description": "Des wraps pratiques à emporter, garnis de légumes croquants.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Tortillas",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-2",
+        "name": "Carotte",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-3",
+        "name": "Salade",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "id": "i-4",
+        "name": "Fromage frais",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Râper la carotte et laver la salade.",
+      "Tartiner les tortillas de fromage frais.",
+      "Ajouter les légumes, rouler et couper en deux."
+    ]
+  },
+  {
+    "id": "r-018",
+    "title": "Poulet citron & semoule",
+    "category": "plat",
+    "difficulty": "moyen",
+    "durationMin": 35,
+    "servings": 2,
+    "estimatedCost": 10.9,
+    "image": "couscous.jpg",
+    "description": "Un plat parfumé au citron avec une semoule légère.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Blanc de poulet",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Semoule",
+        "quantity": 140,
+        "unit": "g"
+      },
+      {
+        "id": "i-3",
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-4",
+        "name": "Yaourt nature",
+        "quantity": 1,
+        "unit": "pot"
+      }
+    ],
+    "steps": [
+      "Faire mariner le poulet avec le citron et les épices.",
+      "Cuire le poulet à la poêle jusqu'à ce qu'il soit doré.",
+      "Préparer la semoule et servir avec une sauce au yaourt."
+    ]
+  },
+  {
+    "id": "r-019",
+    "title": "Salade de fruits colorée",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 3,
+    "estimatedCost": 5.7,
+    "image": "pancakes.jpg",
+    "description": "Un dessert frais et vitaminé à composer avec les fruits du jour.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Pomme",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-2",
+        "name": "Banane",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-3",
+        "name": "Orange",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-4",
+        "name": "Fraises",
+        "quantity": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Laver et éplucher les fruits si nécessaire.",
+      "Couper en morceaux de taille similaire.",
+      "Mélanger avec un peu de jus d'orange et garder au frais."
+    ]
+  },
+  {
+    "id": "r-020",
+    "title": "Pâtes ail & tomate",
+    "category": "petit-budget",
+    "difficulty": "facile",
+    "durationMin": 16,
+    "servings": 2,
+    "estimatedCost": 3.9,
+    "image": "pasta.jpg",
+    "description": "Un plat de placard plein de saveurs avec très peu d'ingrédients.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Pâtes",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Tomates concassées",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "id": "i-3",
+        "name": "Ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "id": "i-4",
+        "name": "Basilic",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Cuire les pâtes al dente.",
+      "Faire revenir l'ail puis ajouter les tomates.",
+      "Laisser mijoter 8 minutes et servir avec le basilic."
+    ]
+  },
+  {
+    "id": "r-021",
+    "title": "Bowl méditerranéen",
+    "category": "vegetarien",
+    "difficulty": "facile",
+    "durationMin": 18,
+    "servings": 2,
+    "estimatedCost": 6.4,
+    "image": "quinoa.jpg",
+    "description": "Un bowl frais et coloré avec quinoa, pois chiches et légumes croquants.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Quinoa",
+        "quantity": 120,
+        "unit": "g"
+      },
+      {
+        "id": "i-2",
+        "name": "Pois chiches cuits",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "id": "i-3",
+        "name": "Concombre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "id": "i-4",
+        "name": "Tomates cerises",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "id": "i-5",
+        "name": "Feta",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Rincer puis cuire le quinoa dans deux fois son volume d’eau.",
+      "Couper le concombre et les tomates en petits morceaux.",
+      "Assembler le bowl avec les pois chiches et la feta émiettée."
+    ]
+  },
+  {
+    "id": "r-022",
+    "title": "Omelette aux épinards",
+    "category": "vegetarien",
+    "difficulty": "facile",
+    "durationMin": 12,
+    "servings": 1,
+    "estimatedCost": 3.2,
+    "image": "omelette.jpg",
+    "description": "Une omelette moelleuse et rapide, parfaite pour un repas léger.",
+    "ingredients": [
+      {
+        "id": "i-1",
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "id": "i-2",
+        "name": "Épinards",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "id": "i-3",
+        "name": "Lait",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "id": "i-4",
+        "name": "Fromage râpé",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Faire tomber les épinards dans une poêle chaude.",
+      "Battre les œufs avec le lait puis verser sur les épinards.",
+      "Ajouter le fromage et cuire à feu doux jusqu’à la texture souhaitée."
+    ]
+  }
+]
