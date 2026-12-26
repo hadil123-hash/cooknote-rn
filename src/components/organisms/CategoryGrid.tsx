@@ -13,6 +13,9 @@ export const categories: CategoryMeta[] = [
   { id: 'boisson', label: 'Boissons', tint: '#EAF0FF', image: 'smoothie' },
   { id: 'petit-budget', label: 'Petit budget', tint: '#FFF2E0', image: 'omelette' },
   { id: 'vegetarien', label: 'Végétarien', tint: '#F2F0FF', image: 'quinoa' },
+  { id: 'healthy', label: 'Healthy', tint: '#EDF6E8', image: 'buddha-bowl' },
+  { id: 'petit-dejeuner', label: 'Petit-déjeuner', tint: '#FFF1E5', image: 'overnight-oats' },
+  { id: 'tunisien', label: 'Tunisienne 🇹🇳', tint: '#EAF4E8', image: 'slata-mechouia' },
 ];
 
 interface CategoryGridProps {
@@ -20,10 +23,7 @@ interface CategoryGridProps {
   horizontal?: boolean;
 }
 
-export function CategoryGrid({
-  onSelect,
-  horizontal = false,
-}: CategoryGridProps): React.JSX.Element {
+export function CategoryGrid({ onSelect, horizontal = false }: CategoryGridProps): React.JSX.Element {
   const { palette } = useTheme();
   return (
     <FlatList
@@ -42,11 +42,7 @@ export function CategoryGrid({
           onPress={() => onSelect(item.id)}
           style={({ pressed }) => [
             styles.category,
-            {
-              backgroundColor: palette.surface,
-              borderColor: palette.border,
-              opacity: pressed ? 0.9 : 1,
-            },
+            { backgroundColor: palette.surface, borderColor: palette.border, opacity: pressed ? 0.9 : 1 },
             horizontal ? styles.horizontal : null,
           ]}
         >
@@ -54,9 +50,7 @@ export function CategoryGrid({
             <Image source={getCategoryImage(item.id)} style={styles.photo} resizeMode="cover" />
           </View>
           <View style={styles.labelRow}>
-            <AppText size="sm" weight="semibold">
-              {item.label}
-            </AppText>
+            <AppText size="sm" weight="semibold" numberOfLines={1}>{item.label}</AppText>
             <Icon name="chevron-right" size={15} color={palette.muted} />
           </View>
         </Pressable>
@@ -71,22 +65,6 @@ const styles = StyleSheet.create({
   category: { flex: 1, borderRadius: 20, overflow: 'hidden', borderWidth: 1, marginBottom: 10 },
   photoWrap: { height: 112, position: 'relative' },
   photo: { width: '100%', height: '100%' },
-  photoBadge: {
-    position: 'absolute',
-    top: 7,
-    right: 7,
-    width: 25,
-    height: 25,
-    borderRadius: 9,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  labelRow: {
-    minHeight: 38,
-    paddingHorizontal: 10,
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-  },
+  labelRow: { minHeight: 38, paddingHorizontal: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   horizontal: { minWidth: 122, marginBottom: 0 },
 });

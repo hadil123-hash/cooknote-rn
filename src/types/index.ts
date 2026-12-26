@@ -1,8 +1,6 @@
 /**
  * Les unions sont dérivées de tableaux `as const` : une seule source de vérité pour le type
  * ET pour les valeurs utilisables à l'exécution (garde de type, filtres, formulaires).
- * Ajouter une catégorie ici fait apparaître une erreur TypeScript partout où une
- * `Record<Category, …>` est incomplète (labels, images, couleurs).
  */
 export const CATEGORIES = [
   'plat',
@@ -11,6 +9,9 @@ export const CATEGORIES = [
   'boisson',
   'petit-budget',
   'vegetarien',
+  'healthy',
+  'petit-dejeuner',
+  'tunisien',
 ] as const;
 export type Category = (typeof CATEGORIES)[number];
 
@@ -20,7 +21,7 @@ export type RequestStatus = 'idle' | 'loading' | 'success' | 'error';
 export type ThemeMode = 'light' | 'dark';
 
 export interface Ingredient {
-  /** Facultatif : absent du JSON de l'énoncé, utilisé seulement comme clé de liste dans le formulaire. */
+  /** Facultatif : absent du JSON de l'énoncé, utilisé comme clé de liste dans le formulaire. */
   id?: string;
   name: string;
   quantity: number;

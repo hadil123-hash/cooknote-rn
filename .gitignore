@@ -15,7 +15,6 @@ vendor/
 
 # Fichiers sensibles : clés de signature, secrets
 *.keystore
-!android/app/debug.keystore
 *.jks
 *.p12
 *.mobileprovision

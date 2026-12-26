@@ -181,7 +181,7 @@
     "durationMin": 20,
     "servings": 2,
     "estimatedCost": 4.8,
-    "image": "salad.jpg",
+    "image": "riz-saute-legumes.jpg",
     "description": "Une recette anti-gaspillage idéale pour utiliser les légumes du réfrigérateur.",
     "ingredients": [
       {
@@ -355,7 +355,7 @@
     "durationMin": 12,
     "servings": 2,
     "estimatedCost": 5.1,
-    "image": "salad.jpg",
+    "image": "tartines-avocat-oeuf.jpg",
     "description": "Des tartines colorées et nourrissantes pour un brunch rapide.",
     "ingredients": [
       {
@@ -391,7 +391,7 @@
     "durationMin": 25,
     "servings": 3,
     "estimatedCost": 4.9,
-    "image": "couscous.jpg",
+    "image": "soupe-lentilles-corail.jpg",
     "description": "Une soupe douce et réconfortante, très économique.",
     "ingredients": [
       {
@@ -433,7 +433,7 @@
     "durationMin": 30,
     "servings": 6,
     "estimatedCost": 7.2,
-    "image": "pancakes.jpg",
+    "image": "muffins-myrtilles.jpg",
     "description": "De petits muffins moelleux avec des fruits acidulés.",
     "ingredients": [
       {
@@ -475,7 +475,7 @@
     "durationMin": 8,
     "servings": 4,
     "estimatedCost": 2.8,
-    "image": "smoothie.jpg",
+    "image": "citronnade-maison.jpg",
     "description": "Une citronnade fraîche, légèrement sucrée et très simple.",
     "ingredients": [
       {
@@ -511,7 +511,7 @@
     "durationMin": 50,
     "servings": 4,
     "estimatedCost": 8.6,
-    "image": "pasta.jpg",
+    "image": "gratin-pommes-terre.jpg",
     "description": "Un gratin doré et crémeux avec des ingrédients simples.",
     "ingredients": [
       {
@@ -595,7 +595,7 @@
     "durationMin": 22,
     "servings": 8,
     "estimatedCost": 6.4,
-    "image": "brownies.jpg",
+    "image": "cookies-pepites.jpg",
     "description": "Des cookies maison croustillants à l'extérieur et tendres au centre.",
     "ingredients": [
       {
@@ -637,7 +637,7 @@
     "durationMin": 10,
     "servings": 3,
     "estimatedCost": 3.5,
-    "image": "smoothie.jpg",
+    "image": "the-glace-peche.jpg",
     "description": "Un thé glacé parfumé à la pêche, idéal pour les journées chaudes.",
     "ingredients": [
       {
@@ -673,7 +673,7 @@
     "durationMin": 15,
     "servings": 2,
     "estimatedCost": 5.8,
-    "image": "quinoa.jpg",
+    "image": "wraps-legumes.jpg",
     "description": "Des wraps pratiques à emporter, garnis de légumes croquants.",
     "ingredients": [
       {
@@ -715,7 +715,7 @@
     "durationMin": 35,
     "servings": 2,
     "estimatedCost": 10.9,
-    "image": "couscous.jpg",
+    "image": "poulet-citron-semoule.jpg",
     "description": "Un plat parfumé au citron avec une semoule légère.",
     "ingredients": [
       {
@@ -757,7 +757,7 @@
     "durationMin": 10,
     "servings": 3,
     "estimatedCost": 5.7,
-    "image": "pancakes.jpg",
+    "image": "salade-fruits-coloree.jpg",
     "description": "Un dessert frais et vitaminé à composer avec les fruits du jour.",
     "ingredients": [
       {
@@ -799,7 +799,7 @@
     "durationMin": 16,
     "servings": 2,
     "estimatedCost": 3.9,
-    "image": "pasta.jpg",
+    "image": "pates-ail-tomate.jpg",
     "description": "Un plat de placard plein de saveurs avec très peu d'ingrédients.",
     "ingredients": [
       {
@@ -841,7 +841,7 @@
     "durationMin": 18,
     "servings": 2,
     "estimatedCost": 6.4,
-    "image": "quinoa.jpg",
+    "image": "bowl-mediterraneen.jpg",
     "description": "Un bowl frais et coloré avec quinoa, pois chiches et légumes croquants.",
     "ingredients": [
       {
@@ -889,7 +889,7 @@
     "durationMin": 12,
     "servings": 1,
     "estimatedCost": 3.2,
-    "image": "omelette.jpg",
+    "image": "omelette-epinards.jpg",
     "description": "Une omelette moelleuse et rapide, parfaite pour un repas léger.",
     "ingredients": [
       {
@@ -921,6 +921,1292 @@
       "Faire tomber les épinards dans une poêle chaude.",
       "Battre les œufs avec le lait puis verser sur les épinards.",
       "Ajouter le fromage et cuire à feu doux jusqu’à la texture souhaitée."
+    ]
+  },
+  {
+    "id": "r-023",
+    "title": "Smoothie tropical mangue-ananas",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "smoothie-mangue-ananas.png",
+    "description": "Un smoothie tropical à la mangue, à l’ananas et à la banane, mixé avec du yaourt et du lait de coco.",
+    "ingredients": [
+      {
+        "name": "Ananas frais",
+        "quantity": 175,
+        "unit": "g"
+      },
+      {
+        "name": "Mangue mûre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Banane",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Yaourt nature",
+        "quantity": 1,
+        "unit": "pot"
+      },
+      {
+        "name": "Lait de coco",
+        "quantity": 8,
+        "unit": "cl"
+      },
+      {
+        "name": "Glaçons",
+        "quantity": 4,
+        "unit": "pièces"
+      }
+    ],
+    "steps": [
+      "Éplucher l’ananas, la mangue et la banane, puis couper les fruits en morceaux.",
+      "Mettre les fruits, le yaourt et le lait de coco dans un blender.",
+      "Mixer jusqu’à obtenir une texture lisse. Ajouter les glaçons et mixer brièvement avant de servir."
+    ]
+  },
+  {
+    "id": "r-024",
+    "title": "Smoothie vert pomme-épinards-banane",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 5,
+    "servings": 2,
+    "image": "smoothie-vert-pomme-epinards-banane.png",
+    "description": "Un smoothie frais aux épinards, à la pomme verte et à la banane.",
+    "ingredients": [
+      {
+        "name": "Banane",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Pomme verte",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Jeunes pousses d’épinards",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Lait végétal",
+        "quantity": 12,
+        "unit": "cl"
+      },
+      {
+        "name": "Eau",
+        "quantity": 8,
+        "unit": "cl"
+      },
+      {
+        "name": "Jus de citron",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Laver la pomme et les épinards. Couper la pomme en quartiers et retirer le cœur.",
+      "Éplucher la banane. Placer les fruits, les épinards, le lait végétal, l’eau et le citron dans le blender.",
+      "Mixer jusqu’à obtenir une boisson homogène. Ajuster avec un peu d’eau si nécessaire."
+    ]
+  },
+  {
+    "id": "r-025",
+    "title": "Smoothie fruits rouges & yaourt",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 5,
+    "servings": 2,
+    "image": "smoothie-fruits-rouges-yaourt.png",
+    "description": "Une boisson onctueuse aux fruits rouges et au yaourt nature.",
+    "ingredients": [
+      {
+        "name": "Fruits rouges",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Banane",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Yaourt nature",
+        "quantity": 1,
+        "unit": "pot"
+      },
+      {
+        "name": "Lait",
+        "quantity": 10,
+        "unit": "cl"
+      },
+      {
+        "name": "Miel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Mettre les fruits rouges, la banane en rondelles et le yaourt dans le blender.",
+      "Ajouter le lait et le miel.",
+      "Mixer jusqu’à obtenir une texture veloutée et servir immédiatement."
+    ]
+  },
+  {
+    "id": "r-026",
+    "title": "Overnight oats banane-chia",
+    "category": "petit-dejeuner",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 1,
+    "image": "overnight-oats-banane-chia.png",
+    "description": "Des flocons d’avoine et des graines de chia reposés au frais toute la nuit, garnis de banane.",
+    "ingredients": [
+      {
+        "name": "Flocons d’avoine",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Graines de chia",
+        "quantity": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Lait",
+        "quantity": 15,
+        "unit": "cl"
+      },
+      {
+        "name": "Banane",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Yaourt nature",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Mélanger les flocons d’avoine, les graines de chia et le lait dans un bocal.",
+      "Couvrir et laisser reposer au réfrigérateur au moins 6 heures, idéalement toute la nuit.",
+      "Le matin, mélanger, ajouter le yaourt et garnir de rondelles de banane et d’une pincée de cannelle."
+    ]
+  },
+  {
+    "id": "r-027",
+    "title": "Pancakes banane-avoine",
+    "category": "petit-dejeuner",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "pancakes-banane-avoine.png",
+    "description": "Des pancakes moelleux à la banane et aux flocons d’avoine, sans farine raffinée.",
+    "ingredients": [
+      {
+        "name": "Banane mûre",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Flocons d’avoine",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Œuf",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Lait",
+        "quantity": 8,
+        "unit": "cl"
+      },
+      {
+        "name": "Levure chimique",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Mixer les flocons d’avoine pour obtenir une farine grossière.",
+      "Ajouter la banane, l’œuf, le lait, la levure et la cannelle. Mixer jusqu’à obtenir une pâte épaisse.",
+      "Verser de petites portions dans une poêle antiadhésive chaude. Cuire environ 2 minutes par face."
+    ]
+  },
+  {
+    "id": "r-028",
+    "title": "Porridge pomme-cannelle",
+    "category": "petit-dejeuner",
+    "difficulty": "facile",
+    "durationMin": 12,
+    "servings": 2,
+    "image": "porridge-pomme-cannelle.png",
+    "description": "Un porridge chaud aux flocons d’avoine, à la pomme et à la cannelle.",
+    "ingredients": [
+      {
+        "name": "Flocons d’avoine",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Lait",
+        "quantity": 35,
+        "unit": "cl"
+      },
+      {
+        "name": "Eau",
+        "quantity": 10,
+        "unit": "cl"
+      },
+      {
+        "name": "Pomme",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Miel",
+        "quantity": 2,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Verser le lait et l’eau dans une casserole et porter doucement à frémissement.",
+      "Ajouter les flocons d’avoine et la cannelle. Cuire à feu doux 5 à 7 minutes en remuant.",
+      "Râper ou couper la pomme en petits dés. L’ajouter en fin de cuisson, puis servir avec le miel."
+    ]
+  },
+  {
+    "id": "r-029",
+    "title": "Buddha bowl patate douce & pois chiches",
+    "category": "healthy",
+    "difficulty": "facile",
+    "durationMin": 35,
+    "servings": 2,
+    "image": "buddha-bowl-patate-douce-pois-chiches.png",
+    "description": "Un bowl végétarien complet avec quinoa, patate douce rôtie, pois chiches et verdure.",
+    "ingredients": [
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Patate douce",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Pois chiches cuits",
+        "quantity": 160,
+        "unit": "g"
+      },
+      {
+        "name": "Jeunes pousses d’épinards",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Paprika",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 200 °C. Couper la patate douce en cubes, mélanger avec la moitié de l’huile, le paprika et le cumin.",
+      "Étaler sur une plaque et rôtir 20 à 25 minutes en retournant à mi-cuisson.",
+      "Rincer le quinoa et le cuire dans deux fois son volume d’eau pendant 12 à 15 minutes, puis égoutter si nécessaire.",
+      "Rincer et égoutter les pois chiches. Répartir quinoa, patate douce, pois chiches et épinards dans deux bols.",
+      "Assaisonner avec le reste d’huile et le jus de citron."
+    ]
+  },
+  {
+    "id": "r-030",
+    "title": "Bowl poulet quinoa & avocat",
+    "category": "healthy",
+    "difficulty": "facile",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "bowl-poulet-quinoa-avocat.png",
+    "description": "Un bowl nourrissant de poulet grillé, quinoa, avocat et légumes frais.",
+    "ingredients": [
+      {
+        "name": "Blanc de poulet",
+        "quantity": 220,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Avocat",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Tomates cerises",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Concombre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Rincer le quinoa et le cuire dans deux fois son volume d’eau pendant 12 à 15 minutes. Laisser tiédir.",
+      "Couper le poulet en lanières, assaisonner et le faire griller dans une poêle avec un peu d’huile jusqu’à cuisson complète.",
+      "Couper l’avocat, les tomates et le concombre.",
+      "Répartir le quinoa, le poulet et les légumes dans deux bols. Arroser de jus de citron et du reste d’huile."
+    ]
+  },
+  {
+    "id": "r-031",
+    "title": "Salade grecque légère",
+    "category": "healthy",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "salade-grecque-legere.png",
+    "description": "Une salade fraîche de tomates, concombre, poivron, feta, olives et origan.",
+    "ingredients": [
+      {
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Concombre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Poivron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Feta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Olives noires",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon rouge",
+        "quantity": 0.25,
+        "unit": "pièce"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Vinaigre",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Origan",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Laver les légumes. Couper les tomates, le concombre et le poivron en morceaux. Émincer finement l’oignon.",
+      "Ajouter la feta en cubes et les olives.",
+      "Assaisonner avec l’huile d’olive, le vinaigre, l’origan, le sel et le poivre. Mélanger délicatement et servir frais."
+    ]
+  },
+  {
+    "id": "r-032",
+    "title": "Wrap poulet, crudités & sauce yaourt",
+    "category": "healthy",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "wrap-poulet-crudites-sauce-yaourt.png",
+    "description": "Un wrap de poulet mariné, crudités croquantes et sauce au yaourt et à la ciboulette.",
+    "ingredients": [
+      {
+        "name": "Tortillas de blé",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Blanc de poulet",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Mélange de crudités",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Yaourt grec nature",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ciboulette",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Curcuma",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Couper le poulet en fines lamelles. Le mélanger avec le cumin, le curcuma, le jus de citron, du sel et du poivre.",
+      "Cuire le poulet dans une poêle huilée jusqu’à ce qu’il soit bien cuit.",
+      "Mélanger le yaourt avec la ciboulette et un peu de jus de citron pour préparer la sauce.",
+      "Garnir les tortillas de crudités, de poulet et de sauce au yaourt. Rouler et servir."
+    ]
+  },
+  {
+    "id": "r-033",
+    "title": "Ojja aux merguez",
+    "category": "tunisien",
+    "difficulty": "facile",
+    "durationMin": 25,
+    "servings": 2,
+    "image": "ojja-merguez.png",
+    "description": "La ojja tunisienne aux merguez : sauce tomate et poivron relevée de harissa, avec des œufs pochés.",
+    "ingredients": [
+      {
+        "name": "Merguez",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Poivron vert",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Piment vert",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "Concentré de tomate",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Tabel-karouia",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Émincer l’oignon, écraser l’ail et couper les tomates et les poivrons en morceaux.",
+      "Faire revenir l’oignon et l’ail dans l’huile d’olive. Ajouter le poivron et le piment, puis les tomates et le concentré dilué dans un peu d’eau.",
+      "Assaisonner avec la harissa, le tabel-karouia, le sel et le poivre. Laisser mijoter jusqu’à obtenir une sauce épaisse.",
+      "Ajouter les merguez en rondelles et cuire jusqu’à ce qu’elles soient bien cuites.",
+      "Casser les œufs sur la sauce, couvrir et laisser cuire jusqu’à ce que les blancs soient pris et les jaunes encore moelleux."
+    ]
+  },
+  {
+    "id": "r-034",
+    "title": "Lablabi tunisien",
+    "category": "tunisien",
+    "difficulty": "facile",
+    "durationMin": 120,
+    "servings": 2,
+    "image": "lablabi-tunisien.png",
+    "description": "Soupe tunisienne de pois chiches parfumée au cumin et au carvi, servie sur du pain rassis avec œuf, harissa et citron.",
+    "ingredients": [
+      {
+        "name": "Pois chiches secs",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Pain rassis",
+        "quantity": 2,
+        "unit": "tranches"
+      },
+      {
+        "name": "Ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Cumin moulu",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Carvi moulu",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 2,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Thon en conserve",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Câpres ou olives",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Faire tremper les pois chiches dans un grand volume d’eau pendant 8 à 12 heures, puis les égoutter.",
+      "Les cuire dans une grande casserole d’eau jusqu’à ce qu’ils soient tendres (environ 1 h à 1 h 30 selon les pois chiches). Ajouter l’ail et le sel en fin de cuisson.",
+      "Ajouter le cumin et le carvi au bouillon. Répartir le pain rassis en morceaux dans deux bols.",
+      "Verser les pois chiches et le bouillon très chaud sur le pain. Ajouter un œuf poché ou mollet par bol.",
+      "Garnir de harissa, thon, câpres ou olives, d’un filet d’huile d’olive et de jus de citron."
+    ]
+  },
+  {
+    "id": "r-035",
+    "title": "Tajine tunisien au poulet",
+    "category": "tunisien",
+    "difficulty": "moyen",
+    "durationMin": 55,
+    "servings": 4,
+    "image": "tajine-tunisien.png",
+    "description": "Le tajine tunisien est une préparation aux œufs cuite au four, proche d’une tortilla épaisse, avec poulet, pommes de terre, persil et fromage.",
+    "ingredients": [
+      {
+        "name": "Blanc de poulet",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Pommes de terre",
+        "quantity": 350,
+        "unit": "g"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 6,
+        "unit": "pièces"
+      },
+      {
+        "name": "Fromage râpé",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Persil",
+        "quantity": 0.5,
+        "unit": "botte"
+      },
+      {
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Curcuma",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Coriandre moulue",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 180 °C. Couper le poulet et les pommes de terre en petits dés.",
+      "Faire revenir l’oignon et l’ail avec le poulet, le curcuma, la coriandre, le sel et le poivre. Ajouter un peu d’eau et cuire jusqu’à ce que le poulet soit tendre et le jus presque réduit.",
+      "Cuire les pommes de terre en dés à la poêle avec un peu d’huile jusqu’à ce qu’elles soient dorées et fondantes.",
+      "Battre les œufs. Ajouter le poulet, les pommes de terre, le persil haché et le fromage râpé.",
+      "Verser dans un plat huilé et cuire 25 à 30 minutes, jusqu’à ce que le tajine soit pris et doré. Laisser tiédir avant de découper."
+    ]
+  },
+  {
+    "id": "r-036",
+    "title": "Rouz jerbi (riz djerbien)",
+    "category": "tunisien",
+    "difficulty": "moyen",
+    "durationMin": 75,
+    "servings": 4,
+    "image": "rouz-jerbi.jpg",
+    "description": "Riz djerbien cuit à la vapeur avec viande, légumes verts, herbes, pois chiches et épices tunisiennes.",
+    "ingredients": [
+      {
+        "name": "Riz",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Bœuf ou agneau en petits dés",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Épinards hachés",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Blettes hachées",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Persil",
+        "quantity": 0.5,
+        "unit": "botte"
+      },
+      {
+        "name": "Petits pois",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Pois chiches trempés",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Tomate",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Concentré de tomate",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Ail",
+        "quantity": 3,
+        "unit": "gousses"
+      },
+      {
+        "name": "Tabel-karouia",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Curcuma",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Faire tremper les pois chiches à l’avance. Rincer le riz et l’égoutter.",
+      "Couper la viande en petits dés. Mélanger avec les épinards, les blettes, le persil, les petits pois, les pois chiches et la tomate en dés.",
+      "Ajouter le concentré de tomate, la harissa, l’ail pilé, le tabel-karouia, le curcuma, le sel, le poivre et l’huile d’olive. Mélanger avec le riz.",
+      "Placer le mélange dans le panier supérieur d’un couscoussier au-dessus d’une marmite d’eau frémissante. Couvrir et cuire à la vapeur environ 60 minutes.",
+      "Remuer délicatement à mi-cuisson pour répartir la vapeur et vérifier que le riz et la viande sont bien cuits."
+    ]
+  },
+  {
+    "id": "r-037",
+    "title": "Mloukhia tunisienne",
+    "category": "tunisien",
+    "difficulty": "moyen",
+    "durationMin": 360,
+    "servings": 4,
+    "image": "mloukhia-tunisienne.jpg",
+    "description": "Ragoût tunisien de poudre de corète et de bœuf, mijoté longuement jusqu’à ce que l’huile remonte en surface.",
+    "ingredients": [
+      {
+        "name": "Poudre de mloukhia (corète)",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Bœuf à mijoter",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 12,
+        "unit": "cl"
+      },
+      {
+        "name": "Eau chaude",
+        "quantity": 1.5,
+        "unit": "l"
+      },
+      {
+        "name": "Ail",
+        "quantity": 4,
+        "unit": "gousses"
+      },
+      {
+        "name": "Laurier",
+        "quantity": 2,
+        "unit": "feuilles"
+      },
+      {
+        "name": "Coriandre moulue",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Carvi moulu",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Harissa",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Sel et poivre",
+        "quantity": 1,
+        "unit": "à ajuster"
+      }
+    ],
+    "steps": [
+      "Dans une marmite à fond épais, mélanger la poudre de mloukhia avec l’huile d’olive à froid jusqu’à obtenir une pâte homogène.",
+      "Ajouter progressivement l’eau chaude en fouettant pour éviter les grumeaux. Porter doucement à frémissement.",
+      "Laisser cuire la base de mloukhia à feu très doux pendant environ 1 h 30, en remuant régulièrement. Ajouter ensuite les morceaux de bœuf, l’ail, le laurier, la coriandre, le carvi, la harissa, le sel et le poivre.",
+      "Poursuivre la cuisson à couvert et à feu très doux pendant environ 4 à 4 h 30, en mélangeant régulièrement et en ajoutant un peu d’eau chaude si nécessaire, jusqu’à ce que la viande soit tendre.",
+      "La sauce doit être très sombre et onctueuse, avec l’huile qui remonte en surface. Servir chaud."
+    ]
+  },
+  {
+    "id": "r-038",
+    "title": "Kafteji tunisien",
+    "category": "tunisien",
+    "difficulty": "moyen",
+    "durationMin": 45,
+    "servings": 4,
+    "image": "kafteji-tunisien.jpg",
+    "description": "Mélange populaire de légumes frits et d’œufs, hachés puis assaisonnés au tabel et à l’huile d’olive.",
+    "ingredients": [
+      {
+        "name": "Pommes de terre",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Poivrons verts",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Courgette",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Potiron",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Persil",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Tabel-karouia",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile de friture",
+        "quantity": 1,
+        "unit": "quantité suffisante"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Laver les légumes et les couper en morceaux. Éplucher les pommes de terre et le potiron.",
+      "Faire frire séparément les pommes de terre, les poivrons, la courgette, le potiron et les tomates jusqu’à ce qu’ils soient tendres. Égoutter sur du papier absorbant.",
+      "Cuire les œufs séparément.",
+      "Réunir les légumes et les œufs dans un grand plat, puis hacher grossièrement au couteau.",
+      "Assaisonner avec le tabel-karouia, le sel et le poivre. Arroser d’un filet d’huile d’olive et parsemer de persil."
+    ]
+  },
+  {
+    "id": "r-039",
+    "title": "Slata mechouia",
+    "category": "tunisien",
+    "difficulty": "facile",
+    "durationMin": 35,
+    "servings": 2,
+    "image": "slata-mechouia.jpg",
+    "description": "Salade tunisienne de tomates et poivrons grillés, relevée à l’ail et au carvi, garnie de thon, œufs et olives.",
+    "ingredients": [
+      {
+        "name": "Tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Poivrons verts",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Piment fort",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "Carvi moulu",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Thon",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Olives",
+        "quantity": 6,
+        "unit": "pièces"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Faire griller les tomates, les poivrons, le piment et l’ail sous le gril ou sur une flamme en les retournant régulièrement.",
+      "Laisser tiédir, puis peler les légumes et retirer les graines des poivrons.",
+      "Hacher finement ou piler les légumes avec l’ail et le carvi. Saler et poivrer.",
+      "Assaisonner avec l’huile d’olive et le jus de citron. Garnir de thon, d’œufs durs en quartiers et d’olives."
+    ]
+  },
+  {
+    "id": "r-040",
+    "title": "Salade tunisienne",
+    "category": "tunisien",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 2,
+    "image": "salade-tunisienne.png",
+    "description": "Salade tunisienne fraîche de tomates, concombre, poivron et oignon, garnie de thon et d’œuf dur.",
+    "ingredients": [
+      {
+        "name": "Tomates fermes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Concombre",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Poivron vert",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Oignon",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Thon",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Œuf",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1.5,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Jus de citron",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Menthe séchée",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Cuire l’œuf dans l’eau bouillante pendant 9 à 10 minutes, puis le refroidir et l’écaler.",
+      "Laver les légumes et les couper en petits dés réguliers. Émincer finement l’oignon.",
+      "Mélanger les légumes avec l’huile d’olive, le jus de citron, la menthe séchée, le sel et le poivre.",
+      "Garnir de thon égoutté et de quartiers d’œuf dur. Réserver au frais avant de servir."
+    ]
+  },
+  {
+    "id": "r-041",
+    "title": "Poisson à la charmoula sfaxienne",
+    "category": "tunisien",
+    "difficulty": "moyen",
+    "durationMin": 210,
+    "servings": 4,
+    "image": "poisson-charmoula.jpg",
+    "description": "Poisson accompagné de la charmoula sfaxienne, sauce traditionnelle longuement confite aux oignons, raisins secs noirs et épices.",
+    "ingredients": [
+      {
+        "name": "Poisson salé dessalé ou poisson grillé",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "Oignons",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Raisins secs noirs",
+        "quantity": 125,
+        "unit": "g"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 10,
+        "unit": "cl"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Clou de girofle moulu",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Boutons de rose séchés",
+        "quantity": 0.5,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Cubèbe ou poivre",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Piment rouge moulu",
+        "quantity": 1,
+        "unit": "pincée"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "à ajuster"
+      }
+    ],
+    "steps": [
+      "Pour la charmoula sfaxienne, émincer finement les oignons. Les faire confire dans l’huile d’olive à feu très doux et à couvert pendant environ 2 heures, jusqu’à ce qu’ils deviennent très fondants.",
+      "Rincer les raisins secs, les mixer avec environ 500 ml d’eau, puis filtrer soigneusement pour récupérer le jus.",
+      "Verser le jus de raisins sur les oignons confits. Ajouter la cannelle, le clou de girofle, les boutons de rose, le cubèbe, le piment et le sel.",
+      "Laisser cuire encore environ 45 à 60 minutes à feu très doux, jusqu’à obtenir une sauce sombre, réduite et onctueuse.",
+      "Cuire ou réchauffer le poisson séparément et le servir accompagné de la charmoula."
+    ]
+  },
+  {
+    "id": "r-042",
+    "title": "Makroudh tunisien",
+    "category": "tunisien",
+    "difficulty": "moyen",
+    "durationMin": 120,
+    "servings": 8,
+    "image": "makroudh-tunisien.jpg",
+    "description": "Pâtisserie tunisienne en losanges de semoule, farcie aux dattes, parfumée à la cannelle et trempée dans le miel.",
+    "ingredients": [
+      {
+        "name": "Semoule moyenne",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Beurre clarifié ou smen fondu",
+        "quantity": 125,
+        "unit": "g"
+      },
+      {
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Eau tiède",
+        "quantity": 12,
+        "unit": "cl"
+      },
+      {
+        "name": "Eau de fleur d’oranger",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Pâte de dattes",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile de friture",
+        "quantity": 1,
+        "unit": "quantité suffisante"
+      },
+      {
+        "name": "Miel",
+        "quantity": 200,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Mélanger la semoule et le sel. Ajouter le beurre clarifié fondu et sabler du bout des doigts pour enrober les grains. Laisser reposer 30 minutes.",
+      "Assouplir la pâte de dattes avec la cannelle et un peu d’eau de fleur d’oranger, puis former un long boudin.",
+      "Ajouter progressivement l’eau tiède et le reste de fleur d’oranger à la semoule. Rassembler sans pétrir fortement.",
+      "Former un boudin de pâte, creuser une rainure, placer le boudin de dattes au centre et refermer. Aplatir légèrement et découper en losanges.",
+      "Faire frire à feu moyen jusqu’à obtenir une couleur dorée. Égoutter puis tremper quelques instants dans le miel tiède."
+    ]
+  },
+  {
+    "id": "r-043",
+    "title": "Assida zgougou",
+    "category": "tunisien",
+    "difficulty": "moyen",
+    "durationMin": 150,
+    "servings": 8,
+    "image": "assida-zgougou.jpg",
+    "description": "Dessert tunisien du Mouled à base de graines de pin d’Alep (zgougou), recouvert de crème pâtissière et décoré de fruits secs.",
+    "ingredients": [
+      {
+        "name": "Pâte de zgougou tamisée",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Eau",
+        "quantity": 1.75,
+        "unit": "l"
+      },
+      {
+        "name": "Farine",
+        "quantity": 350,
+        "unit": "g"
+      },
+      {
+        "name": "Sucre",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Lait",
+        "quantity": 50,
+        "unit": "cl"
+      },
+      {
+        "name": "Jaunes d’œufs",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "Amidon ou maïzena",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Sucre pour la crème",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Fruits secs concassés",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Eau de fleur d’oranger",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Délayer la pâte de zgougou dans une partie de l’eau, mixer si nécessaire, puis filtrer très soigneusement à travers un tamis fin pour retirer les fibres.",
+      "Délayer la farine dans le reste de l’eau froide, puis mélanger avec le liquide filtré de zgougou.",
+      "Verser dans une marmite et cuire à feu doux en remuant sans arrêt jusqu’à épaississement. Ajouter le sucre et poursuivre quelques minutes. Répartir dans des coupes et laisser refroidir.",
+      "Pour la crème, mélanger à froid les jaunes d’œufs, le sucre, l’amidon et un peu de lait. Ajouter le reste du lait puis cuire à feu doux en remuant jusqu’à épaississement. Parfumer avec la fleur d’oranger.",
+      "Étaler la crème sur l’assida refroidie et décorer de fruits secs. Réfrigérer avant de servir."
     ]
   }
 ]
