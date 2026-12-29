@@ -46,6 +46,21 @@ const recipeImages: Record<string, ImageSourcePropType> = {
   'poisson-charmoula.jpg': require('../../assets/images/recipes/poisson-charmoula.jpg'),
   'makroudh-tunisien.jpg': require('../../assets/images/recipes/makroudh-tunisien.jpg'),
   'assida-zgougou.jpg': require('../../assets/images/recipes/assida-zgougou.jpg'),
+  'ananas-coco.jpg': require('../../assets/images/recipes/ananas-coco.jpg'),
+  'delio-menthe.jpg': require('../../assets/images/recipes/delio-menthe.jpg'),
+  'jus-carotte-gingembre.jpg': require('../../assets/images/recipes/jus-carotte-gingembre.jpg'),
+  'pasteque-fraise.jpg': require('../../assets/images/recipes/pasteque-fraise.jpg'),
+  'peche-framboise.jpg': require('../../assets/images/recipes/peche-framboise.jpg'),
+  'the-glace-hibiscus.jpg': require('../../assets/images/recipes/the-glace-hibiscus.jpg'),
+  'bouchees-yaourt-fruits.jpg': require('../../assets/images/recipes/bouchees-yaourt-fruits.jpg'),
+  'energy-balls-dattes-amandes.jpg': require('../../assets/images/recipes/energy-balls-dattes-amandes.jpg'),
+  'mousse-chocolat-avocat.jpg': require('../../assets/images/recipes/mousse-chocolat-avocat.jpg'),
+  'pommes-au-four.jpg': require('../../assets/images/recipes/pommes-au-four.jpg'),
+  'crudites-houmous.jpg': require('../../assets/images/recipes/crudites-houmous.jpg'),
+  'pois-chiches-grilles.jpg': require('../../assets/images/recipes/pois-chiches-grilles.jpg'),
+  'lentilles-legumes-roties.jpg': require('../../assets/images/recipes/lentilles-legumes-roties.jpg'),
+  'tofu-brocoli.jpg': require('../../assets/images/recipes/tofu-brocoli.jpg'),
+  'saumon-patate-douce.jpg': require('../../assets/images/recipes/saumon-patate-douce.jpg'),
 };
 
 const categoryImages: Record<Category, ImageSourcePropType> = {
