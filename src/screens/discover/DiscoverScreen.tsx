@@ -4,7 +4,6 @@ import { FlatList, Image, Pressable, StyleSheet, View } from 'react-native';
 import { useShallow } from 'zustand/react/shallow';
 import { AppLayout } from '@/components/templates/AppLayout';
 import { AppHeader } from '@/components/organisms/AppHeader';
-import { CategoryTiles } from '@/components/organisms/CategoryTiles';
 import { SearchBar } from '@/components/molecules/SearchBar';
 import { RecipeCard } from '@/components/molecules/RecipeCard';
 import { AppText } from '@/components/atoms/AppText';
@@ -175,23 +174,16 @@ export function DiscoverScreen({ navigation }: DiscoverScreenProps): React.JSX.E
           <AppText tone="muted">La recette du jour arrive…</AppText>
         </View>
       )}
-      <View style={styles.sectionHeading}>
-        <AppText size="lg" weight="bold">
-          Catégories
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => navigation.navigate('Categories')}
+        style={[styles.categoriesButton, { backgroundColor: palette.surfaceSoft }]}
+      >
+        <AppText weight="semibold" tone="primary">
+          Voir les catégories
         </AppText>
-        <Pressable
-          accessibilityRole="button"
-          accessibilityLabel="Voir toutes les catégories"
-          onPress={() => navigation.navigate('Categories')}
-          style={styles.seeAll}
-        >
-          <AppText size="xs" tone="primary" weight="semibold">
-            Voir tout
-          </AppText>
-          <Icon name="chevron-right" size={13} color={palette.primaryDark} />
-        </Pressable>
-      </View>
-      <CategoryTiles onSelect={(category) => navigation.navigate('Category', { category })} />
+        <Icon name="chevron-right" size={16} color={palette.primaryDark} />
+      </Pressable>
       <View style={styles.sectionHeading}>
         <AppText size="lg" weight="bold">
           À découvrir
@@ -299,7 +291,15 @@ const styles = StyleSheet.create({
   },
   headingLabel: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   refresh: { flexDirection: 'row', alignItems: 'center', gap: 5 },
-  seeAll: { flexDirection: 'row', alignItems: 'center', gap: 3 },
+  categoriesButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginTop: 16,
+    paddingHorizontal: 18,
+    paddingVertical: 14,
+    borderRadius: 18,
+  },
   dailyMeta: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   dailyPill: {
     flexDirection: 'row',

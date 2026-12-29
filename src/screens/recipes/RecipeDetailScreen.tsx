@@ -1,5 +1,15 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { Alert, Image, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
+import {
+  Alert,
+  Image,
+  Modal,
+  Pressable,
+  ScrollView,
+  Share,
+  StyleSheet,
+  View,
+} from 'react-native';
+import QRCode from 'react-native-qrcode-svg';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import type { DiscoverRecipeDetailProps, RecipesRecipeDetailProps } from '@/navigation/types';
 import { AppButton } from '@/components/atoms/AppButton';
@@ -38,13 +48,10 @@ export function RecipeDetailScreen(props: DetailProps): React.JSX.Element {
   );
   const addRecipe = useShoppingStore((state) => state.addRecipe);
 
-  // 1) La recette est déjà en mémoire (catalogue chargé ou recette perso) ?
   const inMemory = useMemo(
     () => [...catalog, ...personal].find((item) => item.id === recipeId),
     [catalog, personal, recipeId],
   );
-  // 2) Sinon (ex. ouverture depuis les favoris juste après le démarrage) : on la demande
-  //    au repository via le store, avec états chargement / erreur / réessayer.
   const [fetched, setFetched] = useState<Recipe | undefined>(undefined);
   const [status, setStatus] = useState<RequestStatus>(inMemory ? 'success' : 'loading');
   const [error, setError] = useState('');
@@ -73,11 +80,12 @@ export function RecipeDetailScreen(props: DetailProps): React.JSX.Element {
 
   const [servings, setServings] = useState(2);
   const [servingsTouched, setServingsTouched] = useState(false);
+  const [ingredientsOpen, setIngredientsOpen] = useState(true);
+  const [done, setDone] = useState<Record<number, boolean>>({});
+  const [qrVisible, setQrVisible] = useState(false);
   useEffect(() => {
     if (recipe && !servingsTouched) setServings(recipe.servings);
   }, [recipe, servingsTouched]);
-  const [ingredientsOpen, setIngredientsOpen] = useState(true);
-  const [done, setDone] = useState<Record<number, boolean>>({});
 
   const goBack = useCallback(() => props.navigation.goBack(), [props.navigation]);
 
@@ -162,6 +170,7 @@ export function RecipeDetailScreen(props: DetailProps): React.JSX.Element {
                   },
                   '#E5799F',
                 )}
+                {floatingButton('qr-code', 'Afficher le QR code', () => setQrVisible(true), palette.text)}
                 {floatingButton('share', 'Partager la recette', shareRecipe, palette.text)}
               </View>
             </View>
@@ -308,6 +317,49 @@ export function RecipeDetailScreen(props: DetailProps): React.JSX.Element {
           }}
         />
       </SafeAreaView>
+
+      <Modal
+        visible={qrVisible}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setQrVisible(false)}
+      >
+        <Pressable style={styles.qrOverlay} onPress={() => setQrVisible(false)}>
+          <Pressable
+            style={[styles.qrCard, { backgroundColor: palette.surface }]}
+            onPress={(event) => event.stopPropagation()}
+          >
+            <View style={styles.qrHeader}>
+              <AppText size="lg" weight="bold" style={styles.qrTitle}>
+                QR code de la recette
+              </AppText>
+              <Pressable
+                accessibilityRole="button"
+                accessibilityLabel="Fermer le QR code"
+                onPress={() => setQrVisible(false)}
+                hitSlop={10}
+              >
+                <Icon name="x" size={20} color={palette.text} />
+              </Pressable>
+            </View>
+            <AppText align="center" size="sm" tone="muted">
+              Scanne ce code avec CookNote pour retrouver cette recette.
+            </AppText>
+            <View style={styles.qrWhiteBox}>
+              <QRCode
+                value={`cooknote://recipe/${encodeURIComponent(recipe.id)}`}
+                size={210}
+                color="#211A2B"
+                backgroundColor="#FFFFFF"
+              />
+            </View>
+            <AppText size="xs" tone="muted" align="center">
+              {recipe.title}
+            </AppText>
+            <AppButton title="Fermer" variant="secondary" onPress={() => setQrVisible(false)} />
+          </Pressable>
+        </Pressable>
+      </Modal>
     </View>
   );
 }
@@ -398,4 +450,22 @@ const styles = StyleSheet.create({
   },
   stepText: { flex: 1, lineHeight: 22 },
   footer: { paddingHorizontal: 20, paddingTop: 10, paddingBottom: 8 },
+  qrOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(20, 15, 27, 0.72)',
+    alignItems: 'center',
+    justifyContent: 'center',
+    padding: 24,
+  },
+  qrCard: {
+    width: '100%',
+    maxWidth: 360,
+    borderRadius: 24,
+    padding: 22,
+    alignItems: 'center',
+    gap: 15,
+  },
+  qrHeader: { width: '100%', flexDirection: 'row', alignItems: 'center', gap: 8 },
+  qrTitle: { flex: 1, textAlign: 'center' },
+  qrWhiteBox: { padding: 14, backgroundColor: '#FFFFFF', borderRadius: 16 },
 });

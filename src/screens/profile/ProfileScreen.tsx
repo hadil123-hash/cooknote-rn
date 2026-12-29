@@ -1,5 +1,5 @@
 import React from 'react';
-import { Alert, Image, StyleSheet, Switch, View, Pressable } from 'react-native';
+import { Alert, StyleSheet, Switch, View, Pressable } from 'react-native';
 import { AppLayout } from '@/components/templates/AppLayout';
 import { AppText } from '@/components/atoms/AppText';
 import { Icon } from '@/components/atoms/Icon';
@@ -13,6 +13,7 @@ import { useFavoritesStore } from '@/store/useFavoritesStore';
 import { useRecipesStore } from '@/store/useRecipesStore';
 import { useJournalStore, selectAverageRating } from '@/store/useJournalStore';
 import { EMPTY_IDS, EMPTY_RECIPES, EMPTY_JOURNAL_ENTRIES } from '@/store/selectors';
+import { exportRecipesJsonFile, importRecipesJsonFile } from '@/services/recipeTransferService';
 
 export function ProfileScreen(): React.JSX.Element {
   const navigation = useNavigation();
@@ -25,17 +26,49 @@ export function ProfileScreen(): React.JSX.Element {
   const personal = useRecipesStore(
     (state) => state.personalByUser[user?.id ?? ''] ?? EMPTY_RECIPES,
   );
+  const importPersonalRecipes = useRecipesStore((state) => state.importPersonalRecipes);
   const simulateErrors = useRecipesStore((state) => state.simulateErrors);
   const setSimulateErrors = useRecipesStore((state) => state.setSimulateErrors);
   const entries = useJournalStore(
     (state) => state.entriesByUser[user?.id ?? ''] ?? EMPTY_JOURNAL_ENTRIES,
   );
   const average = useJournalStore(selectAverageRating(user?.id ?? ''));
+
   const doLogout = (): void =>
     Alert.alert('Se déconnecter ?', 'Tes données resteront enregistrées sur cet appareil.', [
       { text: 'Annuler', style: 'cancel' },
       { text: 'Déconnexion', style: 'destructive', onPress: logout },
     ]);
+
+  const exportPersonalRecipes = async (): Promise<void> => {
+    try {
+      await exportRecipesJsonFile(personal);
+      Alert.alert('Export prêt', 'Ton fichier JSON a été préparé. Choisis où l’enregistrer.');
+    } catch (error: unknown) {
+      Alert.alert(
+        'Export impossible',
+        error instanceof Error ? error.message : 'Une erreur est survenue pendant l’export.',
+      );
+    }
+  };
+
+  const importPersonalRecipesFromFile = async (): Promise<void> => {
+    if (!user) return;
+    try {
+      const recipes = await importRecipesJsonFile();
+      const summary = importPersonalRecipes(user.id, recipes);
+      Alert.alert(
+        'Import terminé',
+        `${summary.imported} recette(s) importée(s). ${summary.skipped} doublon(s) ignoré(s).`,
+      );
+    } catch (error: unknown) {
+      Alert.alert(
+        'Import impossible',
+        error instanceof Error ? error.message : 'Le fichier ne peut pas être importé.',
+      );
+    }
+  };
+
   const confirmDelete = (): void => {
     if (!user) return;
     Alert.alert(
@@ -53,6 +86,7 @@ export function ProfileScreen(): React.JSX.Element {
       ],
     );
   };
+
   return (
     <AppLayout>
       <ScreenHeader title="Mon profil" icon="user-round" onBack={() => navigation.goBack()} />
@@ -81,33 +115,25 @@ export function ProfileScreen(): React.JSX.Element {
           <AppText size="xl" weight="bold" tone="primary">
             {personal.length}
           </AppText>
-          <AppText size="xs" tone="muted">
-            Créations
-          </AppText>
+          <AppText size="xs" tone="muted">Créations</AppText>
         </View>
         <View style={styles.stat}>
           <AppText size="xl" weight="bold" tone="primary">
             {favorites.length}
           </AppText>
-          <AppText size="xs" tone="muted">
-            Favoris
-          </AppText>
+          <AppText size="xs" tone="muted">Favoris</AppText>
         </View>
         <View style={styles.stat}>
           <AppText size="xl" weight="bold" tone="primary">
             {entries.length}
           </AppText>
-          <AppText size="xs" tone="muted">
-            Plats réalisés
-          </AppText>
+          <AppText size="xs" tone="muted">Plats réalisés</AppText>
         </View>
         <View style={styles.stat}>
           <AppText size="xl" weight="bold" tone="primary">
             {average.toFixed(1)}
           </AppText>
-          <AppText size="xs" tone="muted">
-            Note moyenne
-          </AppText>
+          <AppText size="xs" tone="muted">Note moyenne</AppText>
         </View>
       </View>
       <AppText weight="bold" size="lg" style={styles.section}>
@@ -122,9 +148,7 @@ export function ProfileScreen(): React.JSX.Element {
               <Icon name="moon" size={16} color={palette.primaryDark} />
               <AppText weight="semibold">Mode sombre</AppText>
             </View>
-            <AppText size="xs" tone="muted">
-              Thème prune et lavande
-            </AppText>
+            <AppText size="xs" tone="muted">Thème prune et lavande</AppText>
           </View>
           <Switch
             value={mode === 'dark'}
@@ -153,6 +177,29 @@ export function ProfileScreen(): React.JSX.Element {
           />
         </View>
       </View>
+
+      <AppText size="lg" weight="bold" style={styles.section}>
+        Sauvegarde des recettes
+      </AppText>
+      <View style={[styles.transferCard, { backgroundColor: palette.surfaceSoft }]}>
+        <AppText size="sm" tone="muted">
+          Exporte tes recettes personnelles dans un fichier JSON ou restaure-les depuis une sauvegarde.
+        </AppText>
+        <AppButton
+          title={`Exporter mes recettes (${personal.length})`}
+          variant="secondary"
+          disabled={personal.length === 0}
+          onPress={() => { void exportPersonalRecipes(); }}
+        />
+        <AppButton
+          title="Importer un fichier JSON"
+          onPress={() => { void importPersonalRecipesFromFile(); }}
+        />
+        <AppText size="xs" tone="muted">
+          Les références des photos sont conservées, mais les photos privées de l'ancien téléphone ne sont pas copiées dans le JSON.
+        </AppText>
+      </View>
+
       <AppText size="lg" weight="bold" style={styles.section}>
         À propos
       </AppText>
@@ -172,15 +219,8 @@ export function ProfileScreen(): React.JSX.Element {
     </AppLayout>
   );
 }
+
 const styles = StyleSheet.create({
-  header: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    marginBottom: 15,
-  },
-  titleLine: { flexDirection: 'row', alignItems: 'center', gap: 9 },
-  mascot: { width: 66, height: 66 },
   settingTitle: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   profileCard: {
     borderRadius: 23,
@@ -213,6 +253,7 @@ const styles = StyleSheet.create({
     gap: 10,
     paddingVertical: 10,
   },
+  transferCard: { padding: 16, borderRadius: 20, gap: 10 },
   info: { padding: 16, borderRadius: 18, gap: 8 },
   logout: { marginTop: 24 },
   deleteLink: { paddingVertical: 14 },

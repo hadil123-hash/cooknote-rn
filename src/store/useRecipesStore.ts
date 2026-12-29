@@ -5,6 +5,11 @@ import { recipeRepository } from '@/repositories/recipeRepository';
 import { mmkvStateStorage } from './storage';
 import { EMPTY_RECIPES } from './selectors';
 
+interface ImportPersonalRecipesSummary {
+  imported: number;
+  skipped: number;
+}
+
 interface RecipesState {
   catalog: Recipe[];
   dailyRecipe: Recipe | null;
@@ -20,10 +25,19 @@ interface RecipesState {
   findCatalogRecipe: (recipeId: string) => Promise<Recipe>;
   setSimulateErrors: (value: boolean) => void;
   addPersonalRecipe: (userId: string, draft: RecipeDraft) => Recipe;
+  importPersonalRecipes: (userId: string, recipes: Recipe[]) => ImportPersonalRecipesSummary;
   updatePersonalRecipe: (userId: string, recipeId: string, patch: Partial<RecipeDraft>) => void;
   removePersonalRecipe: (userId: string, recipeId: string) => void;
   clearPersonalRecipes: (userId: string) => void;
 }
+
+const stableImportedId = (sourceId: string): string => {
+  let hash = 7;
+  for (let index = 0; index < sourceId.length; index += 1) {
+    hash = (hash * 31 + sourceId.charCodeAt(index)) >>> 0;
+  }
+  return `personal-import-${hash.toString(36)}`;
+};
 
 export const useRecipesStore = create<RecipesState>()(
   persist(
@@ -83,6 +97,41 @@ export const useRecipesStore = create<RecipesState>()(
           },
         }));
         return recipe;
+      },
+      importPersonalRecipes: (userId, recipes) => {
+        let imported = 0;
+        let skipped = 0;
+        const importedAt = new Date().toISOString();
+        set((state) => {
+          const current = state.personalByUser[userId] ?? EMPTY_RECIPES;
+          const knownIds = new Set(current.map((recipe) => recipe.id));
+          const additions: Recipe[] = [];
+
+          for (const source of recipes) {
+            const id = source.id.startsWith('personal-')
+              ? source.id
+              : stableImportedId(source.id);
+            if (knownIds.has(id)) {
+              skipped += 1;
+              continue;
+            }
+            knownIds.add(id);
+            additions.push({
+              ...source,
+              id,
+              createdByUserId: userId,
+              createdAt: source.createdAt ?? importedAt,
+            });
+          }
+          imported = additions.length;
+          return {
+            personalByUser: {
+              ...state.personalByUser,
+              [userId]: [...current, ...additions],
+            },
+          };
+        });
+        return { imported, skipped };
       },
       updatePersonalRecipe: (userId, recipeId, patch) =>
         set((state) => ({

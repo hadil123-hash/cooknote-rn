@@ -1,5 +1,6 @@
 import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { AppTabsParamList } from './types';
 import { DiscoverStack } from './DiscoverStack';
 import { RecipesStack } from './RecipesStack';
@@ -18,6 +19,7 @@ const tabs: Record<keyof AppTabsParamList, { label: string; icon: IconName }> = 
 
 export function MainTabs(): React.JSX.Element {
   const { palette } = useTheme();
+  const insets = useSafeAreaInsets(); // hauteur des boutons système du téléphone
   return (
     <Tab.Navigator
       screenOptions={({ route }) => ({
@@ -25,8 +27,8 @@ export function MainTabs(): React.JSX.Element {
         tabBarActiveTintColor: palette.primaryDark,
         tabBarInactiveTintColor: palette.muted,
         tabBarStyle: {
-          height: 68,
-          paddingBottom: 8,
+          height: 68 + insets.bottom,
+          paddingBottom: 8 + insets.bottom,
           paddingTop: 7,
           backgroundColor: palette.surface,
           borderTopColor: palette.border,

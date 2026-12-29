@@ -1,93 +1,79 @@
 import React from 'react';
-import { Image, ImageBackground, Pressable, StyleSheet, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { AppButton } from '@/components/atoms/AppButton';
-import { AppText } from '@/components/atoms/AppText';
+import {
+  Image,
+  Pressable,
+  StatusBar,
+  StyleSheet,
+  Text,
+  useWindowDimensions,
+  View,
+} from 'react-native';
 import type { WelcomeScreenProps } from '@/navigation/types';
-import { useTheme } from '@/theme/ThemeContext';
 
-/** Dégradé « maison » (sans librairie) : bandes de plus en plus transparentes. */
-const FADE_STEPS = 14;
-
+/**
+ * Reproduction de la maquette : l'illustration est une image plein écran,
+ * le bouton et le lien sont natifs, placés en % de la maquette (841 × 1870).
+ */
 export function WelcomeScreen({ navigation }: WelcomeScreenProps): React.JSX.Element {
-  const { palette } = useTheme();
-  const insets = useSafeAreaInsets();
+  const { width } = useWindowDimensions();
 
   return (
-    <View style={[styles.screen, { backgroundColor: palette.background }]}>
-      <ImageBackground
-        source={require('../../../assets/images/recipes/pasta.jpg')}
-        style={styles.photo}
-        resizeMode="cover"
-      >
-        <View style={styles.fade} pointerEvents="none">
-          {Array.from({ length: FADE_STEPS }, (_, index) => (
-            <View
-              key={index}
-              style={{
-                flex: 1,
-                backgroundColor: palette.background,
-                opacity: 1 - index / FADE_STEPS,
-              }}
-            />
-          ))}
-        </View>
-      </ImageBackground>
+    <View style={styles.screen}>
+      <StatusBar barStyle="dark-content" />
+      <Image
+        source={require('../../../assets/brand/welcome-background.jpg')}
+        style={styles.background}
+        resizeMode="stretch"
+        accessibilityLabel="CookNote. Cuisinez, explorez, partagez vos meilleures recettes !"
+      />
 
-      <View style={[styles.header, { paddingTop: insets.top + 18 }]}>
-        <Image
-          source={require('../../../assets/brand/illustrations/chef-mascot.png')}
-          style={styles.mascot}
-          resizeMode="contain"
-          accessibilityLabel="Logo CookNote"
-        />
-        <AppText size="title" weight="bold" tone="primary">
-          CookNote
-        </AppText>
-        <AppText align="center" style={styles.tagline}>
-          Cuisinez, explorez, partagez vos meilleures recettes !
-        </AppText>
-        <AppText tone="primary">♡</AppText>
-      </View>
-
-      <View
-        style={[
-          styles.actions,
-          { paddingBottom: Math.max(insets.bottom, 16) + 8, backgroundColor: palette.background },
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => navigation.navigate('Register')}
+        style={({ pressed }) => [
+          styles.button,
+          { borderRadius: width * 0.05, opacity: pressed ? 0.85 : 1 },
         ]}
       >
-        <AppButton title="Commencer" onPress={() => navigation.navigate('Register')} />
-        <Pressable
-          accessibilityRole="button"
-          onPress={() => navigation.navigate('Login')}
-          style={styles.link}
-        >
-          <AppText tone="primary" size="sm">
-            J'ai déjà un compte
-          </AppText>
-        </Pressable>
-      </View>
+        <Text allowFontScaling={false} style={[styles.buttonText, { fontSize: width * 0.043 }]}>
+          Commencer
+        </Text>
+      </Pressable>
+
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => navigation.navigate('Login')}
+        style={styles.link}
+      >
+        <Text allowFontScaling={false} style={[styles.linkText, { fontSize: width * 0.038 }]}>
+          J’ai déjà un compte
+        </Text>
+      </Pressable>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1 },
-  photo: { position: 'absolute', top: 0, left: 0, right: 0, bottom: '24%' },
-  fade: { height: 300 },
-  header: { alignItems: 'center', gap: 6, paddingHorizontal: 28 },
-  mascot: { width: 92, height: 92 },
-  tagline: { maxWidth: 270, lineHeight: 21 },
-  actions: {
+  screen: { flex: 1, backgroundColor: '#FAF4FD' },
+  background: { position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' },
+  button: {
     position: 'absolute',
-    left: 0,
-    right: 0,
-    bottom: 0,
-    paddingHorizontal: 24,
-    paddingTop: 22,
-    gap: 10,
-    borderTopLeftRadius: 32,
-    borderTopRightRadius: 32,
+    left: '5.83%',
+    width: '88.23%',
+    top: '84.92%',
+    height: '5.3%',
+    backgroundColor: '#A98CE4',
+    alignItems: 'center',
+    justifyContent: 'center',
   },
-  link: { alignItems: 'center', paddingVertical: 8 },
+  buttonText: { color: '#FFFFFF', fontWeight: '700' },
+  link: {
+    position: 'absolute',
+    alignSelf: 'center',
+    top: '91.1%',
+    height: '4.3%',
+    paddingHorizontal: 24,
+    justifyContent: 'center',
+  },
+  linkText: { color: '#9471D6', fontWeight: '500' },
 });
