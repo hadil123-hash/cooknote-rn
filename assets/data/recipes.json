@@ -2208,5 +2208,730 @@
       "Pour la crème, mélanger à froid les jaunes d’œufs, le sucre, l’amidon et un peu de lait. Ajouter le reste du lait puis cuire à feu doux en remuant jusqu’à épaississement. Parfumer avec la fleur d’oranger.",
       "Étaler la crème sur l’assida refroidie et décorer de fruits secs. Réfrigérer avant de servir."
     ]
+  },
+  {
+    "id": "r-044",
+    "title": "Smoothie ananas-coco",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 8,
+    "servings": 2,
+    "image": "ananas-coco.jpg",
+    "description": "Un smoothie onctueux qui sent les vacances : ananas frais, lait de coco et yaourt.",
+    "estimatedCost": 3.2,
+    "ingredients": [
+      {
+        "name": "Ananas frais",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Lait de coco",
+        "quantity": 20,
+        "unit": "cl"
+      },
+      {
+        "name": "Yaourt nature",
+        "quantity": 1,
+        "unit": "pot"
+      },
+      {
+        "name": "Noix de coco râpée",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Glaçons",
+        "quantity": 4,
+        "unit": "pièces"
+      }
+    ],
+    "steps": [
+      "Éplucher l’ananas et le couper en morceaux.",
+      "Mettre l’ananas, le lait de coco, le yaourt et la moitié de la noix de coco dans un blender.",
+      "Mixer jusqu’à obtenir une texture lisse, puis ajouter les glaçons et mixer brièvement.",
+      "Servir dans des verres et saupoudrer du reste de noix de coco."
+    ]
+  },
+  {
+    "id": "r-045",
+    "title": "Eau détox Déli’O menthe",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 4,
+    "image": "delio-menthe.jpg",
+    "description": "Une eau fraîche concombre, citron vert et menthe, parfaite pour les journées chaudes.",
+    "estimatedCost": 1.2,
+    "ingredients": [
+      {
+        "name": "Concombre",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Citron vert",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Menthe fraîche",
+        "quantity": 1,
+        "unit": "botte"
+      },
+      {
+        "name": "Eau froide",
+        "quantity": 1.5,
+        "unit": "l"
+      },
+      {
+        "name": "Glaçons",
+        "quantity": 8,
+        "unit": "pièces"
+      }
+    ],
+    "steps": [
+      "Laver le concombre et le couper en rondelles fines.",
+      "Couper les citrons verts en tranches et froisser légèrement les feuilles de menthe.",
+      "Mettre le tout dans une grande carafe, ajouter l’eau et les glaçons.",
+      "Laisser reposer 30 minutes au frais avant de servir."
+    ]
+  },
+  {
+    "id": "r-046",
+    "title": "Jus carotte-gingembre",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 10,
+    "servings": 2,
+    "image": "jus-carotte-gingembre.jpg",
+    "description": "Un jus vitaminé et énergisant, relevé par une pointe de gingembre frais.",
+    "estimatedCost": 2.0,
+    "ingredients": [
+      {
+        "name": "Carottes",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Oranges",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Gingembre frais",
+        "quantity": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Éplucher les carottes et le gingembre, puis les couper en petits morceaux.",
+      "Mixer les carottes et le gingembre avec le jus des oranges et un peu d’eau.",
+      "Filtrer le mélange à travers une passoire fine.",
+      "Ajouter le jus du demi-citron et servir bien frais."
+    ]
+  },
+  {
+    "id": "r-047",
+    "title": "Smoothie pastèque-fraise",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 8,
+    "servings": 2,
+    "image": "pasteque-fraise.jpg",
+    "description": "Un smoothie rose, léger et désaltérant, avec une touche de citron vert et de menthe.",
+    "estimatedCost": 2.8,
+    "ingredients": [
+      {
+        "name": "Pastèque",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Fraises",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Citron vert",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Menthe fraîche",
+        "quantity": 6,
+        "unit": "feuilles"
+      },
+      {
+        "name": "Glaçons",
+        "quantity": 4,
+        "unit": "pièces"
+      }
+    ],
+    "steps": [
+      "Retirer l’écorce et les pépins de la pastèque, puis la couper en cubes.",
+      "Équeuter et rincer les fraises.",
+      "Mixer la pastèque, les fraises, le jus du citron vert, la menthe et les glaçons.",
+      "Servir immédiatement, décoré de quelques feuilles de menthe."
+    ]
+  },
+  {
+    "id": "r-048",
+    "title": "Smoothie pêche-framboise",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 8,
+    "servings": 2,
+    "image": "peche-framboise.jpg",
+    "description": "Un smoothie fruité et crémeux qui marie la douceur de la pêche et l’acidité des framboises.",
+    "estimatedCost": 3.5,
+    "ingredients": [
+      {
+        "name": "Pêches",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Framboises",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Yaourt nature",
+        "quantity": 1,
+        "unit": "pot"
+      },
+      {
+        "name": "Lait",
+        "quantity": 10,
+        "unit": "cl"
+      },
+      {
+        "name": "Miel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Laver les pêches, retirer les noyaux et les couper en morceaux.",
+      "Mettre les pêches, les framboises, le yaourt, le lait et le miel dans un blender.",
+      "Mixer jusqu’à obtenir une texture lisse.",
+      "Servir frais avec quelques framboises entières."
+    ]
+  },
+  {
+    "id": "r-049",
+    "title": "Thé glacé à l’hibiscus",
+    "category": "boisson",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 4,
+    "image": "the-glace-hibiscus.jpg",
+    "description": "Une boisson rouge rubis, acidulée et rafraîchissante, à préparer à l’avance.",
+    "estimatedCost": 1.5,
+    "ingredients": [
+      {
+        "name": "Fleurs d’hibiscus séchées",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Eau",
+        "quantity": 1,
+        "unit": "l"
+      },
+      {
+        "name": "Sucre",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Menthe fraîche",
+        "quantity": 1,
+        "unit": "botte"
+      },
+      {
+        "name": "Glaçons",
+        "quantity": 8,
+        "unit": "pièces"
+      }
+    ],
+    "steps": [
+      "Porter l’eau à ébullition, ajouter l’hibiscus et laisser infuser 10 minutes.",
+      "Filtrer l’infusion, ajouter le sucre et remuer jusqu’à dissolution.",
+      "Laisser refroidir puis réserver au réfrigérateur au moins 2 heures.",
+      "Servir sur des glaçons avec des rondelles de citron et de la menthe."
+    ]
+  },
+  {
+    "id": "r-050",
+    "title": "Bouchées yaourt-fruits",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 4,
+    "image": "bouchees-yaourt-fruits.jpg",
+    "description": "Des petites bouchées glacées au yaourt grec, garnies de fruits rouges et de granola croustillant.",
+    "estimatedCost": 3.0,
+    "ingredients": [
+      {
+        "name": "Yaourt grec",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Miel",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Myrtilles",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Framboises",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "Granola",
+        "quantity": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Mélanger le yaourt grec avec le miel.",
+      "Déposer 8 petits dômes de yaourt sur une assiette ou une plaque recouverte de papier sulfurisé.",
+      "Placer au congélateur pendant 2 heures, jusqu’à ce que les bouchées soient fermes.",
+      "Garnir de myrtilles, de framboises et de granola, puis servir aussitôt."
+    ]
+  },
+  {
+    "id": "r-051",
+    "title": "Energy balls dattes-amandes",
+    "category": "healthy",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 4,
+    "image": "energy-balls-dattes-amandes.jpg",
+    "description": "Des boules énergétiques sans cuisson, parfaites pour une collation saine.",
+    "estimatedCost": 3.5,
+    "ingredients": [
+      {
+        "name": "Dattes dénoyautées",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Amandes",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Noix de coco râpée",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "steps": [
+      "Mixer les amandes jusqu’à obtenir une poudre grossière.",
+      "Ajouter les dattes et la cannelle, puis mixer jusqu’à former une pâte collante.",
+      "Former des boules de la taille d’une noix avec les mains légèrement humides.",
+      "Rouler les boules dans la noix de coco râpée et conserver au frais."
+    ]
+  },
+  {
+    "id": "r-052",
+    "title": "Mousse chocolat-avocat",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 15,
+    "servings": 4,
+    "image": "mousse-chocolat-avocat.jpg",
+    "description": "Une mousse veloutée et gourmande, sans œufs ni crème, grâce à l’avocat bien mûr.",
+    "estimatedCost": 4.0,
+    "ingredients": [
+      {
+        "name": "Avocats mûrs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Cacao en poudre non sucré",
+        "quantity": 4,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Miel",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Lait",
+        "quantity": 5,
+        "unit": "cl"
+      },
+      {
+        "name": "Extrait de vanille",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Framboises",
+        "quantity": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Couper les avocats en deux et récupérer la chair.",
+      "Mixer la chair d’avocat avec le cacao, le miel, le lait et la vanille jusqu’à obtenir une crème très lisse.",
+      "Répartir dans des verrines et laisser reposer 1 heure au réfrigérateur.",
+      "Décorer avec les framboises avant de servir."
+    ]
+  },
+  {
+    "id": "r-053",
+    "title": "Pommes au four",
+    "category": "dessert",
+    "difficulty": "facile",
+    "durationMin": 40,
+    "servings": 4,
+    "image": "pommes-au-four.jpg",
+    "description": "Des pommes fondantes garnies d’avoine, de noix et de miel, à déguster tièdes.",
+    "estimatedCost": 2.5,
+    "ingredients": [
+      {
+        "name": "Pommes",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "Flocons d’avoine",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Noix",
+        "quantity": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Miel",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Cannelle",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Beurre",
+        "quantity": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 180 °C.",
+      "Évider les pommes sans les percer jusqu’en bas.",
+      "Mélanger l’avoine, les noix concassées, le miel, la cannelle et le beurre fondu, puis garnir les pommes.",
+      "Cuire 30 minutes, jusqu’à ce que les pommes soient tendres, et servir tiède."
+    ]
+  },
+  {
+    "id": "r-054",
+    "title": "Crudités et houmous",
+    "category": "entree",
+    "difficulty": "facile",
+    "durationMin": 20,
+    "servings": 4,
+    "image": "crudites-houmous.jpg",
+    "description": "Un houmous maison crémeux servi avec un assortiment de légumes croquants.",
+    "estimatedCost": 3.0,
+    "ingredients": [
+      {
+        "name": "Pois chiches cuits",
+        "quantity": 1,
+        "unit": "boîte"
+      },
+      {
+        "name": "Tahini",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Citron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Carottes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Concombre",
+        "quantity": 1,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Égoutter les pois chiches en gardant un peu de leur jus.",
+      "Mixer les pois chiches avec le tahini, le jus du citron, l’ail, le cumin et 2 cuillères d’huile d’olive, en ajoutant un peu de jus pour lisser.",
+      "Couper les carottes et le concombre en bâtonnets.",
+      "Servir le houmous dans un bol, arrosé du reste d’huile d’olive, entouré des crudités."
+    ]
+  },
+  {
+    "id": "r-055",
+    "title": "Pois chiches grillés",
+    "category": "vegetarien",
+    "difficulty": "facile",
+    "durationMin": 35,
+    "servings": 2,
+    "image": "pois-chiches-grilles.jpg",
+    "description": "Une collation croustillante et épicée, parfaite à grignoter ou à ajouter aux salades.",
+    "estimatedCost": 1.5,
+    "ingredients": [
+      {
+        "name": "Pois chiches cuits",
+        "quantity": 1,
+        "unit": "boîte"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Paprika",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Cumin",
+        "quantity": 0.5,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 200 °C.",
+      "Égoutter, rincer et bien sécher les pois chiches avec un torchon.",
+      "Les mélanger avec l’huile, le paprika, le cumin et le sel.",
+      "Étaler sur une plaque et cuire 25 à 30 minutes en remuant à mi-cuisson, jusqu’à ce qu’ils soient croustillants."
+    ]
+  },
+  {
+    "id": "r-056",
+    "title": "Lentilles et légumes rôtis",
+    "category": "vegetarien",
+    "difficulty": "moyen",
+    "durationMin": 45,
+    "servings": 3,
+    "image": "lentilles-legumes-roties.jpg",
+    "description": "Un plat complet et réconfortant : lentilles, légumes rôtis au four et feta.",
+    "estimatedCost": 3.5,
+    "ingredients": [
+      {
+        "name": "Lentilles vertes",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Patate douce",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Courgette",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "Ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Thym",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Feta",
+        "quantity": 60,
+        "unit": "g"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 200 °C et cuire les lentilles 20 minutes dans l’eau bouillante.",
+      "Couper la patate douce et la courgette en dés, puis les mélanger avec l’huile, l’ail écrasé et le thym.",
+      "Rôtir les légumes 25 minutes en remuant à mi-cuisson.",
+      "Mélanger les lentilles égouttées et les légumes, ajouter un filet de citron et parsemer de feta émiettée."
+    ]
+  },
+  {
+    "id": "r-057",
+    "title": "Tofu-brocoli sauté",
+    "category": "vegetarien",
+    "difficulty": "moyen",
+    "durationMin": 30,
+    "servings": 2,
+    "image": "tofu-brocoli.jpg",
+    "description": "Un bol sauté avec du tofu doré, du brocoli croquant et une sauce soja-gingembre.",
+    "estimatedCost": 4.5,
+    "ingredients": [
+      {
+        "name": "Tofu ferme",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Brocoli",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Quinoa",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "Sauce soja",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Gingembre râpé",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse"
+      },
+      {
+        "name": "Miel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Huile",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Graines de sésame",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      }
+    ],
+    "steps": [
+      "Cuire le quinoa selon les indications du paquet.",
+      "Couper le tofu en cubes et le faire dorer à la poêle avec l’huile.",
+      "Ajouter le brocoli en petits bouquets, l’ail et le gingembre, puis cuire 5 à 6 minutes.",
+      "Verser la sauce soja mélangée au miel, laisser caraméliser, puis servir sur le quinoa avec les graines de sésame."
+    ]
+  },
+  {
+    "id": "r-058",
+    "title": "Saumon et patate douce",
+    "category": "healthy",
+    "difficulty": "moyen",
+    "durationMin": 35,
+    "servings": 2,
+    "image": "saumon-patate-douce.jpg",
+    "description": "Un pavé de saumon doré, accompagné de patate douce rôtie et d’asperges vertes.",
+    "estimatedCost": 12.0,
+    "ingredients": [
+      {
+        "name": "Pavés de saumon",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "Patate douce",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "Asperges vertes",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "Huile d’olive",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "Paprika",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "Citron",
+        "quantity": 0.5,
+        "unit": "pièce"
+      },
+      {
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée"
+      }
+    ],
+    "steps": [
+      "Préchauffer le four à 200 °C. Couper la patate douce en rondelles et les rôtir 20 minutes avec un peu d’huile et de paprika.",
+      "Faire cuire les asperges 5 minutes à la vapeur ou à l’eau bouillante.",
+      "Saisir les pavés de saumon à la poêle avec le reste d’huile, 4 minutes de chaque côté, salés.",
+      "Dresser le saumon avec la patate douce et les asperges, puis arroser de jus de citron."
+    ]
   }
 ]
